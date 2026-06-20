@@ -1,0 +1,7002 @@
+[
+  {
+    "slug": "rocket",
+    "name": "Rocket",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "rocket"
+  },
+  {
+    "slug": "camera",
+    "name": "Camera",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "camera"
+  },
+  {
+    "slug": "coffee",
+    "name": "Coffee",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "coffee"
+  },
+  {
+    "slug": "headphones",
+    "name": "Headphones",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "headphones"
+  },
+  {
+    "slug": "paper-plane",
+    "name": "Paper Plane",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "paper-plane"
+  },
+  {
+    "slug": "sun",
+    "name": "Sun",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "sun"
+  },
+  {
+    "slug": "pencil",
+    "name": "Pencil",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "pencil"
+  },
+  {
+    "slug": "home",
+    "name": "Home",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "home"
+  },
+  {
+    "slug": "clock",
+    "name": "Clock",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "clock"
+  },
+  {
+    "slug": "leaf",
+    "name": "Leaf",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "leaf"
+  },
+  {
+    "slug": "heart",
+    "name": "Heart",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "heart"
+  },
+  {
+    "slug": "folder",
+    "name": "Folder",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder"
+  },
+  {
+    "slug": "book-open",
+    "name": "Book Open",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-open"
+  },
+  {
+    "slug": "music-note",
+    "name": "Music Note",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "music-note"
+  },
+  {
+    "slug": "umbrella",
+    "name": "Umbrella",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "umbrella"
+  },
+  {
+    "slug": "anchor",
+    "name": "Anchor",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "anchor--maps-and-transportation"
+  },
+  {
+    "slug": "mail",
+    "name": "Mail",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "mail"
+  },
+  {
+    "slug": "aperture",
+    "name": "Aperture",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "aperture"
+  },
+  {
+    "slug": "activity",
+    "name": "Activity",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "activity"
+  },
+  {
+    "slug": "analytics",
+    "name": "Analytics",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "analytics"
+  },
+  {
+    "slug": "area-chart",
+    "name": "Area Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "area-chart"
+  },
+  {
+    "slug": "bar-chart",
+    "name": "Bar Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "bar-chart"
+  },
+  {
+    "slug": "bubble-chart",
+    "name": "Bubble Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "bubble-chart"
+  },
+  {
+    "slug": "candlestick-chart",
+    "name": "Candlestick Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "candlestick-chart"
+  },
+  {
+    "slug": "chart-candlestick",
+    "name": "Chart Candlestick",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "chart-candlestick"
+  },
+  {
+    "slug": "chart-column-decreasing",
+    "name": "Chart Column Decreasing",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "chart-column-decreasing"
+  },
+  {
+    "slug": "chart-column-increasing",
+    "name": "Chart Column Increasing",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "chart-column-increasing"
+  },
+  {
+    "slug": "donut-chart",
+    "name": "Donut Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "donut-chart"
+  },
+  {
+    "slug": "flowchart",
+    "name": "Flowchart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "flowchart"
+  },
+  {
+    "slug": "funnel-chart",
+    "name": "Funnel Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "funnel-chart"
+  },
+  {
+    "slug": "gauge",
+    "name": "Gauge",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "gauge"
+  },
+  {
+    "slug": "goal",
+    "name": "Goal",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "goal"
+  },
+  {
+    "slug": "goal-alt",
+    "name": "Goal Alt",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "goal-alt"
+  },
+  {
+    "slug": "heatmap",
+    "name": "Heatmap",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "heatmap"
+  },
+  {
+    "slug": "hierarchy",
+    "name": "Hierarchy",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "hierarchy"
+  },
+  {
+    "slug": "histogram",
+    "name": "Histogram",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "histogram"
+  },
+  {
+    "slug": "line-chart",
+    "name": "Line Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "line-chart"
+  },
+  {
+    "slug": "network",
+    "name": "Network",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "network"
+  },
+  {
+    "slug": "pie-chart",
+    "name": "Pie Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "pie-chart"
+  },
+  {
+    "slug": "presentation",
+    "name": "Presentation",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "presentation"
+  },
+  {
+    "slug": "radar-chart",
+    "name": "Radar Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "radar-chart"
+  },
+  {
+    "slug": "scatter-chart",
+    "name": "Scatter Chart",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "scatter-chart"
+  },
+  {
+    "slug": "sitemap",
+    "name": "Sitemap",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "sitemap"
+  },
+  {
+    "slug": "speedometer",
+    "name": "Speedometer",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "speedometer"
+  },
+  {
+    "slug": "statistics",
+    "name": "Statistics",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "statistics"
+  },
+  {
+    "slug": "target",
+    "name": "Target",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "target"
+  },
+  {
+    "slug": "workflow",
+    "name": "Workflow",
+    "category": "Analytics & data",
+    "categorySlug": "analytics-and-data",
+    "id": "workflow"
+  },
+  {
+    "slug": "check",
+    "name": "Check",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "check"
+  },
+  {
+    "slug": "circle-fading-plus",
+    "name": "Circle Fading Plus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "circle-fading-plus"
+  },
+  {
+    "slug": "circle-minus",
+    "name": "Circle Minus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "circle-minus"
+  },
+  {
+    "slug": "circle-plus",
+    "name": "Circle Plus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "circle-plus"
+  },
+  {
+    "slug": "close",
+    "name": "Close",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "close"
+  },
+  {
+    "slug": "copy",
+    "name": "Copy",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy"
+  },
+  {
+    "slug": "copy-check",
+    "name": "Copy Check",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy-check"
+  },
+  {
+    "slug": "copy-minus",
+    "name": "Copy Minus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy-minus"
+  },
+  {
+    "slug": "copy-plus",
+    "name": "Copy Plus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy-plus"
+  },
+  {
+    "slug": "copy-slash",
+    "name": "Copy Slash",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy-slash"
+  },
+  {
+    "slug": "copy-x",
+    "name": "Copy X",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "copy-x"
+  },
+  {
+    "slug": "cut",
+    "name": "Cut",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "cut"
+  },
+  {
+    "slug": "delete",
+    "name": "Delete",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "delete"
+  },
+  {
+    "slug": "download",
+    "name": "Download",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "download"
+  },
+  {
+    "slug": "duplicate",
+    "name": "Duplicate",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "duplicate"
+  },
+  {
+    "slug": "edit",
+    "name": "Edit",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "edit"
+  },
+  {
+    "slug": "filter",
+    "name": "Filter",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "filter"
+  },
+  {
+    "slug": "import",
+    "name": "Import",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "import"
+  },
+  {
+    "slug": "iteration-ccw",
+    "name": "Iteration Ccw",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "iteration-ccw"
+  },
+  {
+    "slug": "iteration-cw",
+    "name": "Iteration Cw",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "iteration-cw"
+  },
+  {
+    "slug": "lasso",
+    "name": "Lasso",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "lasso"
+  },
+  {
+    "slug": "lasso-select",
+    "name": "Lasso Select",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "lasso-select"
+  },
+  {
+    "slug": "merge",
+    "name": "Merge",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "merge"
+  },
+  {
+    "slug": "minus",
+    "name": "Minus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "minus"
+  },
+  {
+    "slug": "mouse-pointer",
+    "name": "Mouse Pointer",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "mouse-pointer"
+  },
+  {
+    "slug": "mouse-pointer-2",
+    "name": "Mouse Pointer 2",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "mouse-pointer-2"
+  },
+  {
+    "slug": "mouse-pointer-click",
+    "name": "Mouse Pointer Click",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "mouse-pointer-click"
+  },
+  {
+    "slug": "move",
+    "name": "Move",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "move"
+  },
+  {
+    "slug": "paste",
+    "name": "Paste",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "paste"
+  },
+  {
+    "slug": "plus",
+    "name": "Plus",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "plus"
+  },
+  {
+    "slug": "print",
+    "name": "Print",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "print"
+  },
+  {
+    "slug": "redo",
+    "name": "Redo",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "redo"
+  },
+  {
+    "slug": "refresh",
+    "name": "Refresh",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "refresh"
+  },
+  {
+    "slug": "replace",
+    "name": "Replace",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "replace"
+  },
+  {
+    "slug": "save",
+    "name": "Save",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "save"
+  },
+  {
+    "slug": "search",
+    "name": "Search",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "search"
+  },
+  {
+    "slug": "send",
+    "name": "Send",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "send"
+  },
+  {
+    "slug": "share",
+    "name": "Share",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "share"
+  },
+  {
+    "slug": "sort",
+    "name": "Sort",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "sort"
+  },
+  {
+    "slug": "trash",
+    "name": "Trash",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "trash"
+  },
+  {
+    "slug": "undo",
+    "name": "Undo",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "undo"
+  },
+  {
+    "slug": "upload",
+    "name": "Upload",
+    "category": "Basic actions",
+    "categorySlug": "basic-actions",
+    "id": "upload"
+  },
+  {
+    "slug": "book",
+    "name": "Book",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book"
+  },
+  {
+    "slug": "book-a",
+    "name": "Book A",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-a"
+  },
+  {
+    "slug": "book-audio",
+    "name": "Book Audio",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-audio"
+  },
+  {
+    "slug": "book-check",
+    "name": "Book Check",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-check"
+  },
+  {
+    "slug": "book-copy",
+    "name": "Book Copy",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-copy"
+  },
+  {
+    "slug": "book-dashed",
+    "name": "Book Dashed",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-dashed"
+  },
+  {
+    "slug": "book-down",
+    "name": "Book Down",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-down"
+  },
+  {
+    "slug": "book-headphones",
+    "name": "Book Headphones",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-headphones"
+  },
+  {
+    "slug": "book-heart",
+    "name": "Book Heart",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-heart"
+  },
+  {
+    "slug": "book-image",
+    "name": "Book Image",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-image"
+  },
+  {
+    "slug": "book-key",
+    "name": "Book Key",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-key"
+  },
+  {
+    "slug": "book-lock",
+    "name": "Book Lock",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-lock"
+  },
+  {
+    "slug": "book-marked",
+    "name": "Book Marked",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-marked"
+  },
+  {
+    "slug": "book-minus",
+    "name": "Book Minus",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-minus"
+  },
+  {
+    "slug": "book-open-check",
+    "name": "Book Open Check",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-open-check"
+  },
+  {
+    "slug": "book-open-text",
+    "name": "Book Open Text",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-open-text"
+  },
+  {
+    "slug": "book-plus",
+    "name": "Book Plus",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-plus"
+  },
+  {
+    "slug": "book-text",
+    "name": "Book Text",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-text"
+  },
+  {
+    "slug": "book-type",
+    "name": "Book Type",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-type"
+  },
+  {
+    "slug": "book-up",
+    "name": "Book Up",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-up"
+  },
+  {
+    "slug": "book-up-2",
+    "name": "Book Up 2",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-up-2"
+  },
+  {
+    "slug": "book-user",
+    "name": "Book User",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-user"
+  },
+  {
+    "slug": "book-x",
+    "name": "Book X",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "book-x"
+  },
+  {
+    "slug": "bookmark-check",
+    "name": "Bookmark Check",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "bookmark-check"
+  },
+  {
+    "slug": "bookmark-minus",
+    "name": "Bookmark Minus",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "bookmark-minus"
+  },
+  {
+    "slug": "bookmark-off",
+    "name": "Bookmark Off",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "bookmark-off"
+  },
+  {
+    "slug": "bookmark-plus",
+    "name": "Bookmark Plus",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "bookmark-plus"
+  },
+  {
+    "slug": "bookmark-x",
+    "name": "Bookmark X",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "bookmark-x"
+  },
+  {
+    "slug": "graduation-cap",
+    "name": "Graduation Cap",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "graduation-cap"
+  },
+  {
+    "slug": "lectern",
+    "name": "Lectern",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "lectern"
+  },
+  {
+    "slug": "library",
+    "name": "Library",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "library"
+  },
+  {
+    "slug": "library-big",
+    "name": "Library Big",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "library-big"
+  },
+  {
+    "slug": "notebook",
+    "name": "Notebook",
+    "category": "Books & education",
+    "categorySlug": "books-and-education",
+    "id": "notebook"
+  },
+  {
+    "slug": "atm",
+    "name": "Atm",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "atm"
+  },
+  {
+    "slug": "bank",
+    "name": "Bank",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "bank"
+  },
+  {
+    "slug": "banknote",
+    "name": "Banknote",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "banknote"
+  },
+  {
+    "slug": "bitcoin",
+    "name": "Bitcoin",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "bitcoin"
+  },
+  {
+    "slug": "briefcase",
+    "name": "Briefcase",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "briefcase"
+  },
+  {
+    "slug": "briefcase-business",
+    "name": "Briefcase Business",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "briefcase-business"
+  },
+  {
+    "slug": "calculator",
+    "name": "Calculator",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "calculator"
+  },
+  {
+    "slug": "cash",
+    "name": "Cash",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "cash"
+  },
+  {
+    "slug": "coin",
+    "name": "Coin",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "coin"
+  },
+  {
+    "slug": "coins",
+    "name": "Coins",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "coins"
+  },
+  {
+    "slug": "copyleft",
+    "name": "Copyleft",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "copyleft"
+  },
+  {
+    "slug": "copyright",
+    "name": "Copyright",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "copyright"
+  },
+  {
+    "slug": "creative-commons",
+    "name": "Creative Commons",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "creative-commons"
+  },
+  {
+    "slug": "credit-card",
+    "name": "Credit Card",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "credit-card"
+  },
+  {
+    "slug": "currency",
+    "name": "Currency",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "currency"
+  },
+  {
+    "slug": "currency-exchange",
+    "name": "Currency Exchange",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "currency-exchange"
+  },
+  {
+    "slug": "debit-card",
+    "name": "Debit Card",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "debit-card"
+  },
+  {
+    "slug": "dollar",
+    "name": "Dollar",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "dollar"
+  },
+  {
+    "slug": "euro",
+    "name": "Euro",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "euro"
+  },
+  {
+    "slug": "gavel",
+    "name": "Gavel",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "gavel"
+  },
+  {
+    "slug": "hand-coins",
+    "name": "Hand Coins",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "hand-coins"
+  },
+  {
+    "slug": "handshake",
+    "name": "Handshake",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "handshake"
+  },
+  {
+    "slug": "investment",
+    "name": "Investment",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "investment"
+  },
+  {
+    "slug": "invoice",
+    "name": "Invoice",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "invoice"
+  },
+  {
+    "slug": "japanese-yen",
+    "name": "Japanese Yen",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "japanese-yen"
+  },
+  {
+    "slug": "piggy-bank",
+    "name": "Piggy Bank",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "piggy-bank"
+  },
+  {
+    "slug": "portfolio",
+    "name": "Portfolio",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "portfolio"
+  },
+  {
+    "slug": "pound",
+    "name": "Pound",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "pound"
+  },
+  {
+    "slug": "receipt",
+    "name": "Receipt",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "receipt"
+  },
+  {
+    "slug": "safe",
+    "name": "Safe",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "safe"
+  },
+  {
+    "slug": "trending-down",
+    "name": "Trending Down",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "trending-down"
+  },
+  {
+    "slug": "trending-up",
+    "name": "Trending Up",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "trending-up"
+  },
+  {
+    "slug": "wallet",
+    "name": "Wallet",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "wallet"
+  },
+  {
+    "slug": "yen",
+    "name": "Yen",
+    "category": "Business & finance",
+    "categorySlug": "business-and-finance",
+    "id": "yen"
+  },
+  {
+    "slug": "at-sign",
+    "name": "At Sign",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "at-sign"
+  },
+  {
+    "slug": "bell",
+    "name": "Bell",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell"
+  },
+  {
+    "slug": "bell-dot",
+    "name": "Bell Dot",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell-dot"
+  },
+  {
+    "slug": "bell-minus",
+    "name": "Bell Minus",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell-minus"
+  },
+  {
+    "slug": "bell-off",
+    "name": "Bell Off",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell-off"
+  },
+  {
+    "slug": "bell-plus",
+    "name": "Bell Plus",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell-plus"
+  },
+  {
+    "slug": "bell-ring",
+    "name": "Bell Ring",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bell-ring"
+  },
+  {
+    "slug": "bot-message-square",
+    "name": "Bot Message Square",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "bot-message-square"
+  },
+  {
+    "slug": "chat",
+    "name": "Chat",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "chat"
+  },
+  {
+    "slug": "chat-dots",
+    "name": "Chat Dots",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "chat-dots"
+  },
+  {
+    "slug": "comic-text",
+    "name": "Comic Text",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "comic-text"
+  },
+  {
+    "slug": "forward",
+    "name": "Forward",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "forward"
+  },
+  {
+    "slug": "inbox",
+    "name": "Inbox",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "inbox"
+  },
+  {
+    "slug": "mail-open",
+    "name": "Mail Open",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "mail-open"
+  },
+  {
+    "slug": "mailbox",
+    "name": "Mailbox",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "mailbox"
+  },
+  {
+    "slug": "megaphone",
+    "name": "Megaphone",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "megaphone"
+  },
+  {
+    "slug": "megaphone-off",
+    "name": "Megaphone Off",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "megaphone-off"
+  },
+  {
+    "slug": "message",
+    "name": "Message",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "message"
+  },
+  {
+    "slug": "message-circle",
+    "name": "Message Circle",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "message-circle"
+  },
+  {
+    "slug": "message-square",
+    "name": "Message Square",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "message-square"
+  },
+  {
+    "slug": "messages",
+    "name": "Messages",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "messages"
+  },
+  {
+    "slug": "outbox",
+    "name": "Outbox",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "outbox"
+  },
+  {
+    "slug": "phone",
+    "name": "Phone",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone"
+  },
+  {
+    "slug": "phone-call",
+    "name": "Phone Call",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone-call"
+  },
+  {
+    "slug": "phone-incoming",
+    "name": "Phone Incoming",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone-incoming"
+  },
+  {
+    "slug": "phone-missed",
+    "name": "Phone Missed",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone-missed"
+  },
+  {
+    "slug": "phone-off",
+    "name": "Phone Off",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone-off"
+  },
+  {
+    "slug": "phone-outgoing",
+    "name": "Phone Outgoing",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "phone-outgoing"
+  },
+  {
+    "slug": "reply",
+    "name": "Reply",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "reply"
+  },
+  {
+    "slug": "reply-all",
+    "name": "Reply All",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "reply-all"
+  },
+  {
+    "slug": "voicemail",
+    "name": "Voicemail",
+    "category": "Communication",
+    "categorySlug": "communication",
+    "id": "voicemail"
+  },
+  {
+    "slug": "api",
+    "name": "Api",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "api"
+  },
+  {
+    "slug": "binary",
+    "name": "Binary",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "binary"
+  },
+  {
+    "slug": "braces",
+    "name": "Braces",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "braces"
+  },
+  {
+    "slug": "brackets",
+    "name": "Brackets",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "brackets"
+  },
+  {
+    "slug": "brain-circuit",
+    "name": "Brain Circuit",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "brain-circuit"
+  },
+  {
+    "slug": "brain-cog",
+    "name": "Brain Cog",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "brain-cog"
+  },
+  {
+    "slug": "bug",
+    "name": "Bug",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "bug"
+  },
+  {
+    "slug": "code",
+    "name": "Code",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "code"
+  },
+  {
+    "slug": "code-block",
+    "name": "Code Block",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "code-block"
+  },
+  {
+    "slug": "code-xml",
+    "name": "Code Xml",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "code-xml"
+  },
+  {
+    "slug": "command",
+    "name": "Command",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "command"
+  },
+  {
+    "slug": "console",
+    "name": "Console",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "console"
+  },
+  {
+    "slug": "container",
+    "name": "Container",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "container"
+  },
+  {
+    "slug": "container-alt",
+    "name": "Container Alt",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "container-alt"
+  },
+  {
+    "slug": "database-backup",
+    "name": "Database Backup",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "database-backup"
+  },
+  {
+    "slug": "database-zap",
+    "name": "Database Zap",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "database-zap"
+  },
+  {
+    "slug": "debug",
+    "name": "Debug",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "debug"
+  },
+  {
+    "slug": "diff",
+    "name": "Diff",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "diff"
+  },
+  {
+    "slug": "fork",
+    "name": "Fork",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "fork"
+  },
+  {
+    "slug": "function",
+    "name": "Function",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "function"
+  },
+  {
+    "slug": "git",
+    "name": "Git",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git"
+  },
+  {
+    "slug": "git-branch",
+    "name": "Git Branch",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-branch"
+  },
+  {
+    "slug": "git-branch-plus",
+    "name": "Git Branch Plus",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-branch-plus"
+  },
+  {
+    "slug": "git-commit",
+    "name": "Git Commit",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-commit"
+  },
+  {
+    "slug": "git-compare",
+    "name": "Git Compare",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-compare"
+  },
+  {
+    "slug": "git-compare-arrows",
+    "name": "Git Compare Arrows",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-compare-arrows"
+  },
+  {
+    "slug": "git-fork",
+    "name": "Git Fork",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-fork"
+  },
+  {
+    "slug": "git-graph",
+    "name": "Git Graph",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-graph"
+  },
+  {
+    "slug": "git-hub",
+    "name": "Git Hub",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-hub"
+  },
+  {
+    "slug": "git-merge",
+    "name": "Git Merge",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-merge"
+  },
+  {
+    "slug": "git-pull-request",
+    "name": "Git Pull Request",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-pull-request"
+  },
+  {
+    "slug": "git-pull-request-arrow",
+    "name": "Git Pull Request Arrow",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-pull-request-arrow"
+  },
+  {
+    "slug": "git-pull-request-closed",
+    "name": "Git Pull Request Closed",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-pull-request-closed"
+  },
+  {
+    "slug": "git-pull-request-create",
+    "name": "Git Pull Request Create",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-pull-request-create"
+  },
+  {
+    "slug": "git-pull-request-draft",
+    "name": "Git Pull Request Draft",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "git-pull-request-draft"
+  },
+  {
+    "slug": "hash",
+    "name": "Hash",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "hash"
+  },
+  {
+    "slug": "package",
+    "name": "Package",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "package"
+  },
+  {
+    "slug": "repository",
+    "name": "Repository",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "repository"
+  },
+  {
+    "slug": "terminal",
+    "name": "Terminal",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "terminal"
+  },
+  {
+    "slug": "variable",
+    "name": "Variable",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "variable"
+  },
+  {
+    "slug": "webhook",
+    "name": "Webhook",
+    "category": "Development & programming",
+    "categorySlug": "development-and-programming",
+    "id": "webhook"
+  },
+  {
+    "slug": "antenna",
+    "name": "Antenna",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "antenna"
+  },
+  {
+    "slug": "battery-medium",
+    "name": "Battery Medium",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "battery-medium"
+  },
+  {
+    "slug": "bluetooth",
+    "name": "Bluetooth",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bluetooth"
+  },
+  {
+    "slug": "bluetooth-connected",
+    "name": "Bluetooth Connected",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bluetooth-connected"
+  },
+  {
+    "slug": "bluetooth-off",
+    "name": "Bluetooth Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bluetooth-off"
+  },
+  {
+    "slug": "bluetooth-searching",
+    "name": "Bluetooth Searching",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bluetooth-searching"
+  },
+  {
+    "slug": "bot",
+    "name": "Bot",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bot"
+  },
+  {
+    "slug": "bot-off",
+    "name": "Bot Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "bot-off"
+  },
+  {
+    "slug": "cable",
+    "name": "Cable",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "cable"
+  },
+  {
+    "slug": "cast",
+    "name": "Cast",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "cast"
+  },
+  {
+    "slug": "circle-power",
+    "name": "Circle Power",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "circle-power"
+  },
+  {
+    "slug": "circuit-board",
+    "name": "Circuit Board",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "circuit-board"
+  },
+  {
+    "slug": "cpu",
+    "name": "Cpu",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "cpu"
+  },
+  {
+    "slug": "cpu-alt",
+    "name": "Cpu Alt",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "cpu-alt"
+  },
+  {
+    "slug": "database",
+    "name": "Database",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "database"
+  },
+  {
+    "slug": "desktop",
+    "name": "Desktop",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "desktop"
+  },
+  {
+    "slug": "dock",
+    "name": "Dock",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "dock"
+  },
+  {
+    "slug": "ethernet-port",
+    "name": "Ethernet Port",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "ethernet-port"
+  },
+  {
+    "slug": "gpu",
+    "name": "Gpu",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "gpu"
+  },
+  {
+    "slug": "hard-drive",
+    "name": "Hard Drive",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "hard-drive"
+  },
+  {
+    "slug": "hard-drive-download",
+    "name": "Hard Drive Download",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "hard-drive-download"
+  },
+  {
+    "slug": "hard-drive-upload",
+    "name": "Hard Drive Upload",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "hard-drive-upload"
+  },
+  {
+    "slug": "hdmi-port",
+    "name": "Hdmi Port",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "hdmi-port"
+  },
+  {
+    "slug": "keyboard",
+    "name": "Keyboard",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "keyboard"
+  },
+  {
+    "slug": "keyboard-off",
+    "name": "Keyboard Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "keyboard-off"
+  },
+  {
+    "slug": "laptop",
+    "name": "Laptop",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "laptop"
+  },
+  {
+    "slug": "memory",
+    "name": "Memory",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "memory"
+  },
+  {
+    "slug": "memory-stick",
+    "name": "Memory Stick",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "memory-stick"
+  },
+  {
+    "slug": "monitor",
+    "name": "Monitor",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor"
+  },
+  {
+    "slug": "monitor-check",
+    "name": "Monitor Check",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-check"
+  },
+  {
+    "slug": "monitor-cog",
+    "name": "Monitor Cog",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-cog"
+  },
+  {
+    "slug": "monitor-off",
+    "name": "Monitor Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-off"
+  },
+  {
+    "slug": "monitor-smartphone",
+    "name": "Monitor Smartphone",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-smartphone"
+  },
+  {
+    "slug": "monitor-up",
+    "name": "Monitor Up",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-up"
+  },
+  {
+    "slug": "monitor-x",
+    "name": "Monitor X",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "monitor-x"
+  },
+  {
+    "slug": "mouse",
+    "name": "Mouse",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "mouse"
+  },
+  {
+    "slug": "mouse-off",
+    "name": "Mouse Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "mouse-off"
+  },
+  {
+    "slug": "printer",
+    "name": "Printer",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "printer"
+  },
+  {
+    "slug": "router",
+    "name": "Router",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "router"
+  },
+  {
+    "slug": "scanner",
+    "name": "Scanner",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "scanner"
+  },
+  {
+    "slug": "server",
+    "name": "Server",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "server"
+  },
+  {
+    "slug": "smartphone",
+    "name": "Smartphone",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "smartphone"
+  },
+  {
+    "slug": "ssd",
+    "name": "Ssd",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "ssd"
+  },
+  {
+    "slug": "tablet",
+    "name": "Tablet",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "tablet"
+  },
+  {
+    "slug": "television",
+    "name": "Television",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "television"
+  },
+  {
+    "slug": "touchpad",
+    "name": "Touchpad",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "touchpad"
+  },
+  {
+    "slug": "usb",
+    "name": "Usb",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "usb"
+  },
+  {
+    "slug": "watch",
+    "name": "Watch",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "watch"
+  },
+  {
+    "slug": "wifi",
+    "name": "Wifi",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "wifi"
+  },
+  {
+    "slug": "wifi-off",
+    "name": "Wifi Off",
+    "category": "Devices & technology",
+    "categorySlug": "devices-and-technology",
+    "id": "wifi-off"
+  },
+  {
+    "slug": "archive",
+    "name": "Archive",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "archive"
+  },
+  {
+    "slug": "clipboard",
+    "name": "Clipboard",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard"
+  },
+  {
+    "slug": "clipboard-check",
+    "name": "Clipboard Check",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-check"
+  },
+  {
+    "slug": "clipboard-copy",
+    "name": "Clipboard Copy",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-copy"
+  },
+  {
+    "slug": "clipboard-list",
+    "name": "Clipboard List",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-list"
+  },
+  {
+    "slug": "clipboard-minus",
+    "name": "Clipboard Minus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-minus"
+  },
+  {
+    "slug": "clipboard-paste",
+    "name": "Clipboard Paste",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-paste"
+  },
+  {
+    "slug": "clipboard-pen",
+    "name": "Clipboard Pen",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-pen"
+  },
+  {
+    "slug": "clipboard-pen-line",
+    "name": "Clipboard Pen Line",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-pen-line"
+  },
+  {
+    "slug": "clipboard-plus",
+    "name": "Clipboard Plus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-plus"
+  },
+  {
+    "slug": "clipboard-x",
+    "name": "Clipboard X",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "clipboard-x"
+  },
+  {
+    "slug": "cloud-backup",
+    "name": "Cloud Backup",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "cloud-backup"
+  },
+  {
+    "slug": "cloud-check",
+    "name": "Cloud Check",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "cloud-check"
+  },
+  {
+    "slug": "cloud-cog",
+    "name": "Cloud Cog",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "cloud-cog"
+  },
+  {
+    "slug": "cloud-download",
+    "name": "Cloud Download",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "cloud-download"
+  },
+  {
+    "slug": "cloud-upload",
+    "name": "Cloud Upload",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "cloud-upload"
+  },
+  {
+    "slug": "file",
+    "name": "File",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file"
+  },
+  {
+    "slug": "file-archive",
+    "name": "File Archive",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-archive"
+  },
+  {
+    "slug": "file-audio",
+    "name": "File Audio",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-audio"
+  },
+  {
+    "slug": "file-axis-3d",
+    "name": "File Axis 3d",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-axis-3d"
+  },
+  {
+    "slug": "file-badge",
+    "name": "File Badge",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-badge"
+  },
+  {
+    "slug": "file-box",
+    "name": "File Box",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-box"
+  },
+  {
+    "slug": "file-chart-column",
+    "name": "File Chart Column",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-chart-column"
+  },
+  {
+    "slug": "file-chart-pie",
+    "name": "File Chart Pie",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-chart-pie"
+  },
+  {
+    "slug": "file-check",
+    "name": "File Check",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-check"
+  },
+  {
+    "slug": "file-check-2",
+    "name": "File Check 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-check-2"
+  },
+  {
+    "slug": "file-clock",
+    "name": "File Clock",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-clock"
+  },
+  {
+    "slug": "file-code",
+    "name": "File Code",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-code"
+  },
+  {
+    "slug": "file-cog",
+    "name": "File Cog",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-cog"
+  },
+  {
+    "slug": "file-diff",
+    "name": "File Diff",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-diff"
+  },
+  {
+    "slug": "file-digit",
+    "name": "File Digit",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-digit"
+  },
+  {
+    "slug": "file-download",
+    "name": "File Download",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-download"
+  },
+  {
+    "slug": "file-heart",
+    "name": "File Heart",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-heart"
+  },
+  {
+    "slug": "file-image",
+    "name": "File Image",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-image"
+  },
+  {
+    "slug": "file-input",
+    "name": "File Input",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-input"
+  },
+  {
+    "slug": "file-json",
+    "name": "File Json",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-json"
+  },
+  {
+    "slug": "file-json-2",
+    "name": "File Json 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-json-2"
+  },
+  {
+    "slug": "file-key",
+    "name": "File Key",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-key"
+  },
+  {
+    "slug": "file-key-2",
+    "name": "File Key 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-key-2"
+  },
+  {
+    "slug": "file-lock",
+    "name": "File Lock",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-lock"
+  },
+  {
+    "slug": "file-lock-2",
+    "name": "File Lock 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-lock-2"
+  },
+  {
+    "slug": "file-minus",
+    "name": "File Minus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-minus"
+  },
+  {
+    "slug": "file-minus-2",
+    "name": "File Minus 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-minus-2"
+  },
+  {
+    "slug": "file-music",
+    "name": "File Music",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-music"
+  },
+  {
+    "slug": "file-output",
+    "name": "File Output",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-output"
+  },
+  {
+    "slug": "file-pdf",
+    "name": "File Pdf",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-pdf"
+  },
+  {
+    "slug": "file-pen",
+    "name": "File Pen",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-pen"
+  },
+  {
+    "slug": "file-pen-line",
+    "name": "File Pen Line",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-pen-line"
+  },
+  {
+    "slug": "file-play",
+    "name": "File Play",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-play"
+  },
+  {
+    "slug": "file-plus",
+    "name": "File Plus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-plus"
+  },
+  {
+    "slug": "file-plus-2",
+    "name": "File Plus 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-plus-2"
+  },
+  {
+    "slug": "file-scan",
+    "name": "File Scan",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-scan"
+  },
+  {
+    "slug": "file-search",
+    "name": "File Search",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-search"
+  },
+  {
+    "slug": "file-search-2",
+    "name": "File Search 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-search-2"
+  },
+  {
+    "slug": "file-sliders",
+    "name": "File Sliders",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-sliders"
+  },
+  {
+    "slug": "file-spreadsheet",
+    "name": "File Spreadsheet",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-spreadsheet"
+  },
+  {
+    "slug": "file-stack",
+    "name": "File Stack",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-stack"
+  },
+  {
+    "slug": "file-symlink",
+    "name": "File Symlink",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-symlink"
+  },
+  {
+    "slug": "file-terminal",
+    "name": "File Terminal",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-terminal"
+  },
+  {
+    "slug": "file-text",
+    "name": "File Text",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-text"
+  },
+  {
+    "slug": "file-type",
+    "name": "File Type",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-type"
+  },
+  {
+    "slug": "file-type-2",
+    "name": "File Type 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-type-2"
+  },
+  {
+    "slug": "file-up",
+    "name": "File Up",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-up"
+  },
+  {
+    "slug": "file-upload",
+    "name": "File Upload",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-upload"
+  },
+  {
+    "slug": "file-user",
+    "name": "File User",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-user"
+  },
+  {
+    "slug": "file-video",
+    "name": "File Video",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-video"
+  },
+  {
+    "slug": "file-warning",
+    "name": "File Warning",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-warning"
+  },
+  {
+    "slug": "file-x",
+    "name": "File X",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-x"
+  },
+  {
+    "slug": "file-x-2",
+    "name": "File X 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "file-x-2"
+  },
+  {
+    "slug": "files",
+    "name": "Files",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "files"
+  },
+  {
+    "slug": "folder-archive",
+    "name": "Folder Archive",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-archive"
+  },
+  {
+    "slug": "folder-check",
+    "name": "Folder Check",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-check"
+  },
+  {
+    "slug": "folder-clock",
+    "name": "Folder Clock",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-clock"
+  },
+  {
+    "slug": "folder-code",
+    "name": "Folder Code",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-code"
+  },
+  {
+    "slug": "folder-cog",
+    "name": "Folder Cog",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-cog"
+  },
+  {
+    "slug": "folder-dot",
+    "name": "Folder Dot",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-dot"
+  },
+  {
+    "slug": "folder-down",
+    "name": "Folder Down",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-down"
+  },
+  {
+    "slug": "folder-git",
+    "name": "Folder Git",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-git"
+  },
+  {
+    "slug": "folder-git-2",
+    "name": "Folder Git 2",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-git-2"
+  },
+  {
+    "slug": "folder-heart",
+    "name": "Folder Heart",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-heart"
+  },
+  {
+    "slug": "folder-input",
+    "name": "Folder Input",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-input"
+  },
+  {
+    "slug": "folder-kanban",
+    "name": "Folder Kanban",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-kanban"
+  },
+  {
+    "slug": "folder-key",
+    "name": "Folder Key",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-key"
+  },
+  {
+    "slug": "folder-lock",
+    "name": "Folder Lock",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-lock"
+  },
+  {
+    "slug": "folder-minus",
+    "name": "Folder Minus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-minus"
+  },
+  {
+    "slug": "folder-open",
+    "name": "Folder Open",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-open"
+  },
+  {
+    "slug": "folder-open-dot",
+    "name": "Folder Open Dot",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-open-dot"
+  },
+  {
+    "slug": "folder-output",
+    "name": "Folder Output",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-output"
+  },
+  {
+    "slug": "folder-pen",
+    "name": "Folder Pen",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-pen"
+  },
+  {
+    "slug": "folder-plus",
+    "name": "Folder Plus",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-plus"
+  },
+  {
+    "slug": "folder-root",
+    "name": "Folder Root",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-root"
+  },
+  {
+    "slug": "folder-search",
+    "name": "Folder Search",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-search"
+  },
+  {
+    "slug": "folder-sync",
+    "name": "Folder Sync",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-sync"
+  },
+  {
+    "slug": "folder-tree",
+    "name": "Folder Tree",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-tree"
+  },
+  {
+    "slug": "folder-up",
+    "name": "Folder Up",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-up"
+  },
+  {
+    "slug": "folder-x",
+    "name": "Folder X",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "folder-x"
+  },
+  {
+    "slug": "paperclip",
+    "name": "Paperclip",
+    "category": "Files & folders",
+    "categorySlug": "files-and-folders",
+    "id": "paperclip"
+  },
+  {
+    "slug": "banana",
+    "name": "Banana",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "banana"
+  },
+  {
+    "slug": "bean",
+    "name": "Bean",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "bean"
+  },
+  {
+    "slug": "bean-off",
+    "name": "Bean Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "bean-off"
+  },
+  {
+    "slug": "beef",
+    "name": "Beef",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "beef"
+  },
+  {
+    "slug": "beef-off",
+    "name": "Beef Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "beef-off"
+  },
+  {
+    "slug": "beer",
+    "name": "Beer",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "beer"
+  },
+  {
+    "slug": "beer-off",
+    "name": "Beer Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "beer-off"
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "blender"
+  },
+  {
+    "slug": "bottle-wine",
+    "name": "Bottle Wine",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "bottle-wine"
+  },
+  {
+    "slug": "cake",
+    "name": "Cake",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cake"
+  },
+  {
+    "slug": "cake-slice",
+    "name": "Cake Slice",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cake-slice"
+  },
+  {
+    "slug": "candy",
+    "name": "Candy",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "candy"
+  },
+  {
+    "slug": "candy-cane",
+    "name": "Candy Cane",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "candy-cane"
+  },
+  {
+    "slug": "candy-off",
+    "name": "Candy Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "candy-off"
+  },
+  {
+    "slug": "carrot",
+    "name": "Carrot",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "carrot"
+  },
+  {
+    "slug": "chef-hat",
+    "name": "Chef Hat",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "chef-hat"
+  },
+  {
+    "slug": "cherry",
+    "name": "Cherry",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cherry"
+  },
+  {
+    "slug": "cookie",
+    "name": "Cookie",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cookie"
+  },
+  {
+    "slug": "cooking-pot",
+    "name": "Cooking Pot",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cooking-pot"
+  },
+  {
+    "slug": "croissant",
+    "name": "Croissant",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "croissant"
+  },
+  {
+    "slug": "cup-soda",
+    "name": "Cup Soda",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "cup-soda"
+  },
+  {
+    "slug": "dessert",
+    "name": "Dessert",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "dessert"
+  },
+  {
+    "slug": "donut",
+    "name": "Donut",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "donut"
+  },
+  {
+    "slug": "drumstick",
+    "name": "Drumstick",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "drumstick"
+  },
+  {
+    "slug": "egg",
+    "name": "Egg",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "egg"
+  },
+  {
+    "slug": "egg-fried",
+    "name": "Egg Fried",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "egg-fried"
+  },
+  {
+    "slug": "egg-off",
+    "name": "Egg Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "egg-off"
+  },
+  {
+    "slug": "glass-water",
+    "name": "Glass Water",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "glass-water"
+  },
+  {
+    "slug": "grape",
+    "name": "Grape",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "grape"
+  },
+  {
+    "slug": "ham",
+    "name": "Ham",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "ham"
+  },
+  {
+    "slug": "hand-platter",
+    "name": "Hand Platter",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "hand-platter"
+  },
+  {
+    "slug": "hop",
+    "name": "Hop",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "hop"
+  },
+  {
+    "slug": "hop-off",
+    "name": "Hop Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "hop-off"
+  },
+  {
+    "slug": "ice-cream-bowl",
+    "name": "Ice Cream Bowl",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "ice-cream-bowl"
+  },
+  {
+    "slug": "ice-cream-cone",
+    "name": "Ice Cream Cone",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "ice-cream-cone"
+  },
+  {
+    "slug": "lollipop",
+    "name": "Lollipop",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "lollipop"
+  },
+  {
+    "slug": "martini",
+    "name": "Martini",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "martini"
+  },
+  {
+    "slug": "microwave",
+    "name": "Microwave",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "microwave"
+  },
+  {
+    "slug": "milk",
+    "name": "Milk",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "milk"
+  },
+  {
+    "slug": "milk-off",
+    "name": "Milk Off",
+    "category": "Food & drink",
+    "categorySlug": "food-and-drink",
+    "id": "milk-off"
+  },
+  {
+    "slug": "atom",
+    "name": "Atom",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "atom"
+  },
+  {
+    "slug": "bandage",
+    "name": "Bandage",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "bandage"
+  },
+  {
+    "slug": "beaker",
+    "name": "Beaker",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "beaker"
+  },
+  {
+    "slug": "biceps-flexed",
+    "name": "Biceps Flexed",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "biceps-flexed"
+  },
+  {
+    "slug": "bone",
+    "name": "Bone",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "bone"
+  },
+  {
+    "slug": "brain",
+    "name": "Brain",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "brain"
+  },
+  {
+    "slug": "briefcase-medical",
+    "name": "Briefcase Medical",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "briefcase-medical"
+  },
+  {
+    "slug": "cigarette",
+    "name": "Cigarette",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "cigarette"
+  },
+  {
+    "slug": "cigarette-off",
+    "name": "Cigarette Off",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "cigarette-off"
+  },
+  {
+    "slug": "cross",
+    "name": "Cross",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "cross"
+  },
+  {
+    "slug": "dna",
+    "name": "Dna",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "dna"
+  },
+  {
+    "slug": "dna-off",
+    "name": "Dna Off",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "dna-off"
+  },
+  {
+    "slug": "ear",
+    "name": "Ear",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "ear"
+  },
+  {
+    "slug": "ear-off",
+    "name": "Ear Off",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "ear-off"
+  },
+  {
+    "slug": "flask-conical",
+    "name": "Flask Conical",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "flask-conical"
+  },
+  {
+    "slug": "flask-conical-off",
+    "name": "Flask Conical Off",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "flask-conical-off"
+  },
+  {
+    "slug": "flask-round",
+    "name": "Flask Round",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "flask-round"
+  },
+  {
+    "slug": "hand-heart",
+    "name": "Hand Heart",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "hand-heart"
+  },
+  {
+    "slug": "hand-helping",
+    "name": "Hand Helping",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "hand-helping"
+  },
+  {
+    "slug": "heart-pulse",
+    "name": "Heart Pulse",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "heart-pulse"
+  },
+  {
+    "slug": "microscope",
+    "name": "Microscope",
+    "category": "Health & science",
+    "categorySlug": "health-and-science",
+    "id": "microscope"
+  },
+  {
+    "slug": "air-vent",
+    "name": "Air Vent",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "air-vent"
+  },
+  {
+    "slug": "amphora",
+    "name": "Amphora",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "amphora"
+  },
+  {
+    "slug": "armchair",
+    "name": "Armchair",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "armchair"
+  },
+  {
+    "slug": "bath",
+    "name": "Bath",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "bath"
+  },
+  {
+    "slug": "bed",
+    "name": "Bed",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "bed"
+  },
+  {
+    "slug": "bed-double",
+    "name": "Bed Double",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "bed-double"
+  },
+  {
+    "slug": "bed-single",
+    "name": "Bed Single",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "bed-single"
+  },
+  {
+    "slug": "blinds",
+    "name": "Blinds",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "blinds"
+  },
+  {
+    "slug": "brick-wall",
+    "name": "Brick Wall",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "brick-wall"
+  },
+  {
+    "slug": "building",
+    "name": "Building",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "building"
+  },
+  {
+    "slug": "building-2",
+    "name": "Building 2",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "building-2"
+  },
+  {
+    "slug": "castle",
+    "name": "Castle",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "castle"
+  },
+  {
+    "slug": "church",
+    "name": "Church",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "church"
+  },
+  {
+    "slug": "couch",
+    "name": "Couch",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "couch"
+  },
+  {
+    "slug": "dam",
+    "name": "Dam",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "dam"
+  },
+  {
+    "slug": "door-closed",
+    "name": "Door Closed",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "door-closed"
+  },
+  {
+    "slug": "door-open",
+    "name": "Door Open",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "door-open"
+  },
+  {
+    "slug": "factory",
+    "name": "Factory",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "factory"
+  },
+  {
+    "slug": "fan",
+    "name": "Fan",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "fan"
+  },
+  {
+    "slug": "fence",
+    "name": "Fence",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "fence"
+  },
+  {
+    "slug": "heater",
+    "name": "Heater",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "heater"
+  },
+  {
+    "slug": "hospital",
+    "name": "Hospital",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "hospital"
+  },
+  {
+    "slug": "hotel",
+    "name": "Hotel",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "hotel"
+  },
+  {
+    "slug": "lamp",
+    "name": "Lamp",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp"
+  },
+  {
+    "slug": "lamp-ceiling",
+    "name": "Lamp Ceiling",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp-ceiling"
+  },
+  {
+    "slug": "lamp-desk",
+    "name": "Lamp Desk",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp-desk"
+  },
+  {
+    "slug": "lamp-floor",
+    "name": "Lamp Floor",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp-floor"
+  },
+  {
+    "slug": "lamp-wall-down",
+    "name": "Lamp Wall Down",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp-wall-down"
+  },
+  {
+    "slug": "lamp-wall-up",
+    "name": "Lamp Wall Up",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "lamp-wall-up"
+  },
+  {
+    "slug": "land-plot",
+    "name": "Land Plot",
+    "category": "Home & buildings",
+    "categorySlug": "home-and-buildings",
+    "id": "land-plot"
+  },
+  {
+    "slug": "align-center-horizontal",
+    "name": "Align Center Horizontal",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-center-horizontal"
+  },
+  {
+    "slug": "align-center-vertical",
+    "name": "Align Center Vertical",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-center-vertical"
+  },
+  {
+    "slug": "align-end-horizontal",
+    "name": "Align End Horizontal",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-end-horizontal"
+  },
+  {
+    "slug": "align-end-vertical",
+    "name": "Align End Vertical",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-end-vertical"
+  },
+  {
+    "slug": "align-start-horizontal",
+    "name": "Align Start Horizontal",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-start-horizontal"
+  },
+  {
+    "slug": "align-start-vertical",
+    "name": "Align Start Vertical",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "align-start-vertical"
+  },
+  {
+    "slug": "axis-3d",
+    "name": "Axis 3d",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "axis-3d"
+  },
+  {
+    "slug": "blend",
+    "name": "Blend",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "blend"
+  },
+  {
+    "slug": "blocks",
+    "name": "Blocks",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "blocks"
+  },
+  {
+    "slug": "bring-to-front",
+    "name": "Bring To Front",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "bring-to-front"
+  },
+  {
+    "slug": "brush",
+    "name": "Brush",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "brush"
+  },
+  {
+    "slug": "circle",
+    "name": "Circle",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "circle"
+  },
+  {
+    "slug": "columns",
+    "name": "Columns",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "columns"
+  },
+  {
+    "slug": "combine",
+    "name": "Combine",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "combine"
+  },
+  {
+    "slug": "component",
+    "name": "Component",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "component"
+  },
+  {
+    "slug": "cone",
+    "name": "Cone",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "cone"
+  },
+  {
+    "slug": "crosshair",
+    "name": "Crosshair",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "crosshair"
+  },
+  {
+    "slug": "cuboid",
+    "name": "Cuboid",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "cuboid"
+  },
+  {
+    "slug": "cylinder",
+    "name": "Cylinder",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "cylinder"
+  },
+  {
+    "slug": "dashboard",
+    "name": "Dashboard",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "dashboard"
+  },
+  {
+    "slug": "diameter",
+    "name": "Diameter",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "diameter"
+  },
+  {
+    "slug": "diamond",
+    "name": "Diamond",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "diamond"
+  },
+  {
+    "slug": "drafting-compass",
+    "name": "Drafting Compass",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "drafting-compass"
+  },
+  {
+    "slug": "eraser",
+    "name": "Eraser",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "eraser"
+  },
+  {
+    "slug": "expand",
+    "name": "Expand",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "expand"
+  },
+  {
+    "slug": "eyedropper",
+    "name": "Eyedropper",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "eyedropper"
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "figma"
+  },
+  {
+    "slug": "fill",
+    "name": "Fill",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "fill"
+  },
+  {
+    "slug": "flip-horizontal-2",
+    "name": "Flip Horizontal 2",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "flip-horizontal-2"
+  },
+  {
+    "slug": "flip-vertical-2",
+    "name": "Flip Vertical 2",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "flip-vertical-2"
+  },
+  {
+    "slug": "fold-horizontal",
+    "name": "Fold Horizontal",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "fold-horizontal"
+  },
+  {
+    "slug": "fold-vertical",
+    "name": "Fold Vertical",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "fold-vertical"
+  },
+  {
+    "slug": "form",
+    "name": "Form",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "form"
+  },
+  {
+    "slug": "frame",
+    "name": "Frame",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "frame"
+  },
+  {
+    "slug": "frame-alt",
+    "name": "Frame Alt",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "frame-alt"
+  },
+  {
+    "slug": "gradient",
+    "name": "Gradient",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "gradient"
+  },
+  {
+    "slug": "grid",
+    "name": "Grid",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grid"
+  },
+  {
+    "slug": "grid-2x2-check",
+    "name": "Grid 2x2 Check",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grid-2x2-check"
+  },
+  {
+    "slug": "grid-2x2-plus",
+    "name": "Grid 2x2 Plus",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grid-2x2-plus"
+  },
+  {
+    "slug": "grid-2x2-x",
+    "name": "Grid 2x2 X",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grid-2x2-x"
+  },
+  {
+    "slug": "grip",
+    "name": "Grip",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grip"
+  },
+  {
+    "slug": "grip-horizontal",
+    "name": "Grip Horizontal",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grip-horizontal"
+  },
+  {
+    "slug": "grip-vertical",
+    "name": "Grip Vertical",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "grip-vertical"
+  },
+  {
+    "slug": "hexagon",
+    "name": "Hexagon",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "hexagon"
+  },
+  {
+    "slug": "inspection-panel",
+    "name": "Inspection Panel",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "inspection-panel"
+  },
+  {
+    "slug": "kanban",
+    "name": "Kanban",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "kanban"
+  },
+  {
+    "slug": "layers",
+    "name": "Layers",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "layers"
+  },
+  {
+    "slug": "layout",
+    "name": "Layout",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "layout"
+  },
+  {
+    "slug": "list",
+    "name": "List",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "list"
+  },
+  {
+    "slug": "move-3d",
+    "name": "Move 3d",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "move-3d"
+  },
+  {
+    "slug": "paintbrush",
+    "name": "Paintbrush",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "paintbrush"
+  },
+  {
+    "slug": "palette",
+    "name": "Palette",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "palette"
+  },
+  {
+    "slug": "pen-tool",
+    "name": "Pen Tool",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "pen-tool"
+  },
+  {
+    "slug": "rectangle",
+    "name": "Rectangle",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "rectangle"
+  },
+  {
+    "slug": "rows",
+    "name": "Rows",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "rows"
+  },
+  {
+    "slug": "ruler",
+    "name": "Ruler",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "ruler"
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "shapes"
+  },
+  {
+    "slug": "square",
+    "name": "Square",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "square"
+  },
+  {
+    "slug": "table",
+    "name": "Table",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "table"
+  },
+  {
+    "slug": "triangle",
+    "name": "Triangle",
+    "category": "Layout & design",
+    "categorySlug": "layout-and-design",
+    "id": "triangle"
+  },
+  {
+    "slug": "ambulance",
+    "name": "Ambulance",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "ambulance"
+  },
+  {
+    "slug": "backpack",
+    "name": "Backpack",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "backpack"
+  },
+  {
+    "slug": "baggage-claim",
+    "name": "Baggage Claim",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "baggage-claim"
+  },
+  {
+    "slug": "bicycle",
+    "name": "Bicycle",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "bicycle"
+  },
+  {
+    "slug": "binoculars",
+    "name": "Binoculars",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "binoculars"
+  },
+  {
+    "slug": "bus",
+    "name": "Bus",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "bus"
+  },
+  {
+    "slug": "bus-front",
+    "name": "Bus Front",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "bus-front"
+  },
+  {
+    "slug": "cable-car",
+    "name": "Cable Car",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "cable-car"
+  },
+  {
+    "slug": "car",
+    "name": "Car",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "car"
+  },
+  {
+    "slug": "car-front",
+    "name": "Car Front",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "car-front"
+  },
+  {
+    "slug": "car-taxi-front",
+    "name": "Car Taxi Front",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "car-taxi-front"
+  },
+  {
+    "slug": "caravan",
+    "name": "Caravan",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "caravan"
+  },
+  {
+    "slug": "circle-parking-off",
+    "name": "Circle Parking Off",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "circle-parking-off"
+  },
+  {
+    "slug": "concierge-bell",
+    "name": "Concierge Bell",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "concierge-bell"
+  },
+  {
+    "slug": "current-location",
+    "name": "Current Location",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "current-location"
+  },
+  {
+    "slug": "destination",
+    "name": "Destination",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "destination"
+  },
+  {
+    "slug": "directions",
+    "name": "Directions",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "directions"
+  },
+  {
+    "slug": "ev-charger",
+    "name": "Ev Charger",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "ev-charger"
+  },
+  {
+    "slug": "ferris-wheel",
+    "name": "Ferris Wheel",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "ferris-wheel"
+  },
+  {
+    "slug": "flag",
+    "name": "Flag",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "flag"
+  },
+  {
+    "slug": "footprints",
+    "name": "Footprints",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "footprints"
+  },
+  {
+    "slug": "fuel",
+    "name": "Fuel",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "fuel"
+  },
+  {
+    "slug": "gps",
+    "name": "Gps",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "gps"
+  },
+  {
+    "slug": "life-buoy",
+    "name": "Life Buoy",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "life-buoy"
+  },
+  {
+    "slug": "locate-off",
+    "name": "Locate Off",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "locate-off"
+  },
+  {
+    "slug": "location",
+    "name": "Location",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "location"
+  },
+  {
+    "slug": "luggage",
+    "name": "Luggage",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "luggage"
+  },
+  {
+    "slug": "map",
+    "name": "Map",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "map"
+  },
+  {
+    "slug": "map-pin",
+    "name": "Map Pin",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "map-pin"
+  },
+  {
+    "slug": "map-pin-off",
+    "name": "Map Pin Off",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "map-pin-off"
+  },
+  {
+    "slug": "map-pin-plus",
+    "name": "Map Pin Plus",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "map-pin-plus"
+  },
+  {
+    "slug": "map-pinned",
+    "name": "Map Pinned",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "map-pinned"
+  },
+  {
+    "slug": "milestone",
+    "name": "Milestone",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "milestone"
+  },
+  {
+    "slug": "motorcycle",
+    "name": "Motorcycle",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "motorcycle"
+  },
+  {
+    "slug": "parking",
+    "name": "Parking",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "parking"
+  },
+  {
+    "slug": "plane",
+    "name": "Plane",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "plane"
+  },
+  {
+    "slug": "plane-landing",
+    "name": "Plane Landing",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "plane-landing"
+  },
+  {
+    "slug": "plane-takeoff",
+    "name": "Plane Takeoff",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "plane-takeoff"
+  },
+  {
+    "slug": "ship",
+    "name": "Ship",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "ship"
+  },
+  {
+    "slug": "subway",
+    "name": "Subway",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "subway"
+  },
+  {
+    "slug": "taxi",
+    "name": "Taxi",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "taxi"
+  },
+  {
+    "slug": "traffic-light",
+    "name": "Traffic Light",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "traffic-light"
+  },
+  {
+    "slug": "train",
+    "name": "Train",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "train"
+  },
+  {
+    "slug": "tram",
+    "name": "Tram",
+    "category": "Maps & transportation",
+    "categorySlug": "maps-and-transportation",
+    "id": "tram"
+  },
+  {
+    "slug": "airplay",
+    "name": "Airplay",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "airplay"
+  },
+  {
+    "slug": "boom-box",
+    "name": "Boom Box",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "boom-box"
+  },
+  {
+    "slug": "cassette-tape",
+    "name": "Cassette Tape",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "cassette-tape"
+  },
+  {
+    "slug": "circle-pause",
+    "name": "Circle Pause",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "circle-pause"
+  },
+  {
+    "slug": "circle-play",
+    "name": "Circle Play",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "circle-play"
+  },
+  {
+    "slug": "circle-stop",
+    "name": "Circle Stop",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "circle-stop"
+  },
+  {
+    "slug": "disc",
+    "name": "Disc",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "disc"
+  },
+  {
+    "slug": "disc-2",
+    "name": "Disc 2",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "disc-2"
+  },
+  {
+    "slug": "disc-3",
+    "name": "Disc 3",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "disc-3"
+  },
+  {
+    "slug": "drama",
+    "name": "Drama",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "drama"
+  },
+  {
+    "slug": "drum",
+    "name": "Drum",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "drum"
+  },
+  {
+    "slug": "equalizer",
+    "name": "Equalizer",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "equalizer"
+  },
+  {
+    "slug": "fast-forward",
+    "name": "Fast Forward",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "fast-forward"
+  },
+  {
+    "slug": "guitar",
+    "name": "Guitar",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "guitar"
+  },
+  {
+    "slug": "headset",
+    "name": "Headset",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "headset"
+  },
+  {
+    "slug": "keyboard-music",
+    "name": "Keyboard Music",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "keyboard-music"
+  },
+  {
+    "slug": "list-music",
+    "name": "List Music",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "list-music"
+  },
+  {
+    "slug": "list-video",
+    "name": "List Video",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "list-video"
+  },
+  {
+    "slug": "microphone",
+    "name": "Microphone",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "microphone"
+  },
+  {
+    "slug": "microphone-off",
+    "name": "Microphone Off",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "microphone-off"
+  },
+  {
+    "slug": "music",
+    "name": "Music",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "music"
+  },
+  {
+    "slug": "pause",
+    "name": "Pause",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "pause"
+  },
+  {
+    "slug": "play",
+    "name": "Play",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "play"
+  },
+  {
+    "slug": "playlist",
+    "name": "Playlist",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "playlist"
+  },
+  {
+    "slug": "radio",
+    "name": "Radio",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "radio"
+  },
+  {
+    "slug": "record",
+    "name": "Record",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "record"
+  },
+  {
+    "slug": "repeat",
+    "name": "Repeat",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "repeat"
+  },
+  {
+    "slug": "repeat-one",
+    "name": "Repeat One",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "repeat-one"
+  },
+  {
+    "slug": "rewind",
+    "name": "Rewind",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "rewind"
+  },
+  {
+    "slug": "shuffle",
+    "name": "Shuffle",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "shuffle"
+  },
+  {
+    "slug": "skip-back",
+    "name": "Skip Back",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "skip-back"
+  },
+  {
+    "slug": "skip-forward",
+    "name": "Skip Forward",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "skip-forward"
+  },
+  {
+    "slug": "speaker",
+    "name": "Speaker",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "speaker"
+  },
+  {
+    "slug": "stop",
+    "name": "Stop",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "stop"
+  },
+  {
+    "slug": "volume",
+    "name": "Volume",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "volume"
+  },
+  {
+    "slug": "volume-down",
+    "name": "Volume Down",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "volume-down"
+  },
+  {
+    "slug": "volume-mute",
+    "name": "Volume Mute",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "volume-mute"
+  },
+  {
+    "slug": "volume-off",
+    "name": "Volume Off",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "volume-off"
+  },
+  {
+    "slug": "volume-up",
+    "name": "Volume Up",
+    "category": "Media & playback",
+    "categorySlug": "media-and-playback",
+    "id": "volume-up"
+  },
+  {
+    "slug": "arrow-down",
+    "name": "Arrow Down",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "arrow-down"
+  },
+  {
+    "slug": "arrow-left",
+    "name": "Arrow Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "arrow-left"
+  },
+  {
+    "slug": "arrow-right",
+    "name": "Arrow Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "arrow-right"
+  },
+  {
+    "slug": "arrow-up",
+    "name": "Arrow Up",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "arrow-up"
+  },
+  {
+    "slug": "chevron-down",
+    "name": "Chevron Down",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "chevron-down"
+  },
+  {
+    "slug": "chevron-left",
+    "name": "Chevron Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "chevron-left"
+  },
+  {
+    "slug": "chevron-right",
+    "name": "Chevron Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "chevron-right"
+  },
+  {
+    "slug": "chevron-up",
+    "name": "Chevron Up",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "chevron-up"
+  },
+  {
+    "slug": "compass",
+    "name": "Compass",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "compass"
+  },
+  {
+    "slug": "corner-down-left",
+    "name": "Corner Down Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-down-left"
+  },
+  {
+    "slug": "corner-down-right",
+    "name": "Corner Down Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-down-right"
+  },
+  {
+    "slug": "corner-left-down",
+    "name": "Corner Left Down",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-left-down"
+  },
+  {
+    "slug": "corner-left-up",
+    "name": "Corner Left Up",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-left-up"
+  },
+  {
+    "slug": "corner-right-down",
+    "name": "Corner Right Down",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-right-down"
+  },
+  {
+    "slug": "corner-right-up",
+    "name": "Corner Right Up",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-right-up"
+  },
+  {
+    "slug": "corner-up-left",
+    "name": "Corner Up Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-up-left"
+  },
+  {
+    "slug": "corner-up-right",
+    "name": "Corner Up Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "corner-up-right"
+  },
+  {
+    "slug": "double-chevron-left",
+    "name": "Double Chevron Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "double-chevron-left"
+  },
+  {
+    "slug": "double-chevron-right",
+    "name": "Double Chevron Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "double-chevron-right"
+  },
+  {
+    "slug": "ellipsis",
+    "name": "Ellipsis",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "ellipsis"
+  },
+  {
+    "slug": "ellipsis-vertical",
+    "name": "Ellipsis Vertical",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "ellipsis-vertical"
+  },
+  {
+    "slug": "external-link",
+    "name": "External Link",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "external-link"
+  },
+  {
+    "slug": "flag-off",
+    "name": "Flag Off",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "flag-off"
+  },
+  {
+    "slug": "flag-triangle-left",
+    "name": "Flag Triangle Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "flag-triangle-left"
+  },
+  {
+    "slug": "flag-triangle-right",
+    "name": "Flag Triangle Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "flag-triangle-right"
+  },
+  {
+    "slug": "globe",
+    "name": "Globe",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "globe"
+  },
+  {
+    "slug": "hamburger-menu",
+    "name": "Hamburger Menu",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "hamburger-menu"
+  },
+  {
+    "slug": "menu",
+    "name": "Menu",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "menu"
+  },
+  {
+    "slug": "menu-square",
+    "name": "Menu Square",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "menu-square"
+  },
+  {
+    "slug": "more-horizontal",
+    "name": "More Horizontal",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "more-horizontal"
+  },
+  {
+    "slug": "more-vertical",
+    "name": "More Vertical",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "more-vertical"
+  },
+  {
+    "slug": "move-diagonal",
+    "name": "Move Diagonal",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-diagonal"
+  },
+  {
+    "slug": "move-diagonal-2",
+    "name": "Move Diagonal 2",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-diagonal-2"
+  },
+  {
+    "slug": "move-down-left",
+    "name": "Move Down Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-down-left"
+  },
+  {
+    "slug": "move-down-right",
+    "name": "Move Down Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-down-right"
+  },
+  {
+    "slug": "move-up-left",
+    "name": "Move Up Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-up-left"
+  },
+  {
+    "slug": "move-up-right",
+    "name": "Move Up Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "move-up-right"
+  },
+  {
+    "slug": "navigation",
+    "name": "Navigation",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "navigation"
+  },
+  {
+    "slug": "panel-left",
+    "name": "Panel Left",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "panel-left"
+  },
+  {
+    "slug": "panel-right",
+    "name": "Panel Right",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "panel-right"
+  },
+  {
+    "slug": "route",
+    "name": "Route",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "route"
+  },
+  {
+    "slug": "sidebar",
+    "name": "Sidebar",
+    "category": "Navigation",
+    "categorySlug": "navigation",
+    "id": "sidebar"
+  },
+  {
+    "slug": "camera-off",
+    "name": "Camera Off",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "camera-off"
+  },
+  {
+    "slug": "clapperboard",
+    "name": "Clapperboard",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "clapperboard"
+  },
+  {
+    "slug": "contrast",
+    "name": "Contrast",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "contrast"
+  },
+  {
+    "slug": "crop",
+    "name": "Crop",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "crop"
+  },
+  {
+    "slug": "film",
+    "name": "Film",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "film"
+  },
+  {
+    "slug": "flash",
+    "name": "Flash",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "flash"
+  },
+  {
+    "slug": "flash-off",
+    "name": "Flash Off",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "flash-off"
+  },
+  {
+    "slug": "flip-horizontal",
+    "name": "Flip Horizontal",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "flip-horizontal"
+  },
+  {
+    "slug": "flip-vertical",
+    "name": "Flip Vertical",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "flip-vertical"
+  },
+  {
+    "slug": "focus",
+    "name": "Focus",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "focus"
+  },
+  {
+    "slug": "gallery",
+    "name": "Gallery",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery"
+  },
+  {
+    "slug": "gallery-horizontal",
+    "name": "Gallery Horizontal",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery-horizontal"
+  },
+  {
+    "slug": "gallery-horizontal-end",
+    "name": "Gallery Horizontal End",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery-horizontal-end"
+  },
+  {
+    "slug": "gallery-thumbnails",
+    "name": "Gallery Thumbnails",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery-thumbnails"
+  },
+  {
+    "slug": "gallery-vertical",
+    "name": "Gallery Vertical",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery-vertical"
+  },
+  {
+    "slug": "gallery-vertical-end",
+    "name": "Gallery Vertical End",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "gallery-vertical-end"
+  },
+  {
+    "slug": "image",
+    "name": "Image",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image"
+  },
+  {
+    "slug": "image-down",
+    "name": "Image Down",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-down"
+  },
+  {
+    "slug": "image-minus",
+    "name": "Image Minus",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-minus"
+  },
+  {
+    "slug": "image-off",
+    "name": "Image Off",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-off"
+  },
+  {
+    "slug": "image-play",
+    "name": "Image Play",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-play"
+  },
+  {
+    "slug": "image-plus",
+    "name": "Image Plus",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-plus"
+  },
+  {
+    "slug": "image-up",
+    "name": "Image Up",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "image-up"
+  },
+  {
+    "slug": "panorama",
+    "name": "Panorama",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "panorama"
+  },
+  {
+    "slug": "picture-in-picture",
+    "name": "Picture In Picture",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "picture-in-picture"
+  },
+  {
+    "slug": "rotate-left",
+    "name": "Rotate Left",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "rotate-left"
+  },
+  {
+    "slug": "rotate-right",
+    "name": "Rotate Right",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "rotate-right"
+  },
+  {
+    "slug": "scan",
+    "name": "Scan",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "scan"
+  },
+  {
+    "slug": "slideshow",
+    "name": "Slideshow",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "slideshow"
+  },
+  {
+    "slug": "timelapse",
+    "name": "Timelapse",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "timelapse"
+  },
+  {
+    "slug": "video",
+    "name": "Video",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "video"
+  },
+  {
+    "slug": "video-off",
+    "name": "Video Off",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "video-off"
+  },
+  {
+    "slug": "webcam",
+    "name": "Webcam",
+    "category": "Photography & video",
+    "categorySlug": "photography-and-video",
+    "id": "webcam"
+  },
+  {
+    "slug": "authentication",
+    "name": "Authentication",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "authentication"
+  },
+  {
+    "slug": "ban",
+    "name": "Ban",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "ban"
+  },
+  {
+    "slug": "barcode",
+    "name": "Barcode",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "barcode"
+  },
+  {
+    "slug": "bomb",
+    "name": "Bomb",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "bomb"
+  },
+  {
+    "slug": "cctv",
+    "name": "Cctv",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "cctv"
+  },
+  {
+    "slug": "certificate",
+    "name": "Certificate",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "certificate"
+  },
+  {
+    "slug": "earth-lock",
+    "name": "Earth Lock",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "earth-lock"
+  },
+  {
+    "slug": "eye",
+    "name": "Eye",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "eye"
+  },
+  {
+    "slug": "eye-off",
+    "name": "Eye Off",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "eye-off"
+  },
+  {
+    "slug": "face-scan",
+    "name": "Face Scan",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "face-scan"
+  },
+  {
+    "slug": "firewall",
+    "name": "Firewall",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "firewall"
+  },
+  {
+    "slug": "id-scan",
+    "name": "Id Scan",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "id-scan"
+  },
+  {
+    "slug": "incognito",
+    "name": "Incognito",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "incognito"
+  },
+  {
+    "slug": "key",
+    "name": "Key",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "key"
+  },
+  {
+    "slug": "key-round",
+    "name": "Key Round",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "key-round"
+  },
+  {
+    "slug": "key-square",
+    "name": "Key Square",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "key-square"
+  },
+  {
+    "slug": "keyhole",
+    "name": "Keyhole",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "keyhole"
+  },
+  {
+    "slug": "lock",
+    "name": "Lock",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "lock"
+  },
+  {
+    "slug": "passkey",
+    "name": "Passkey",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "passkey"
+  },
+  {
+    "slug": "password",
+    "name": "Password",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "password"
+  },
+  {
+    "slug": "privacy",
+    "name": "Privacy",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "privacy"
+  },
+  {
+    "slug": "qr-code",
+    "name": "Qr Code",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "qr-code"
+  },
+  {
+    "slug": "security-camera",
+    "name": "Security Camera",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "security-camera"
+  },
+  {
+    "slug": "shield",
+    "name": "Shield",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "shield"
+  },
+  {
+    "slug": "shield-alert",
+    "name": "Shield Alert",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "shield-alert"
+  },
+  {
+    "slug": "shield-check",
+    "name": "Shield Check",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "shield-check"
+  },
+  {
+    "slug": "shield-lock",
+    "name": "Shield Lock",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "shield-lock"
+  },
+  {
+    "slug": "shield-x",
+    "name": "Shield X",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "shield-x"
+  },
+  {
+    "slug": "unlock",
+    "name": "Unlock",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "unlock"
+  },
+  {
+    "slug": "verified",
+    "name": "Verified",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "verified"
+  },
+  {
+    "slug": "vpn",
+    "name": "Vpn",
+    "category": "Security & privacy",
+    "categorySlug": "security-and-privacy",
+    "id": "vpn"
+  },
+  {
+    "slug": "box",
+    "name": "Box",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "box"
+  },
+  {
+    "slug": "boxes",
+    "name": "Boxes",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "boxes"
+  },
+  {
+    "slug": "cart-check",
+    "name": "Cart Check",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "cart-check"
+  },
+  {
+    "slug": "cart-minus",
+    "name": "Cart Minus",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "cart-minus"
+  },
+  {
+    "slug": "cart-plus",
+    "name": "Cart Plus",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "cart-plus"
+  },
+  {
+    "slug": "checkout",
+    "name": "Checkout",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "checkout"
+  },
+  {
+    "slug": "coupon",
+    "name": "Coupon",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "coupon"
+  },
+  {
+    "slug": "delivery",
+    "name": "Delivery",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "delivery"
+  },
+  {
+    "slug": "discount",
+    "name": "Discount",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "discount"
+  },
+  {
+    "slug": "forklift",
+    "name": "Forklift",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "forklift"
+  },
+  {
+    "slug": "gem",
+    "name": "Gem",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "gem"
+  },
+  {
+    "slug": "gift",
+    "name": "Gift",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "gift"
+  },
+  {
+    "slug": "gift-card",
+    "name": "Gift Card",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "gift-card"
+  },
+  {
+    "slug": "package-check",
+    "name": "Package Check",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "package-check"
+  },
+  {
+    "slug": "package-open",
+    "name": "Package Open",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "package-open"
+  },
+  {
+    "slug": "package-return",
+    "name": "Package Return",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "package-return"
+  },
+  {
+    "slug": "percentage",
+    "name": "Percentage",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "percentage"
+  },
+  {
+    "slug": "price-tag",
+    "name": "Price Tag",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "price-tag"
+  },
+  {
+    "slug": "product",
+    "name": "Product",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "product"
+  },
+  {
+    "slug": "shipping",
+    "name": "Shipping",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "shipping"
+  },
+  {
+    "slug": "shopping-bag",
+    "name": "Shopping Bag",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "shopping-bag"
+  },
+  {
+    "slug": "shopping-basket",
+    "name": "Shopping Basket",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "shopping-basket"
+  },
+  {
+    "slug": "shopping-cart",
+    "name": "Shopping Cart",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "shopping-cart"
+  },
+  {
+    "slug": "store",
+    "name": "Store",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "store"
+  },
+  {
+    "slug": "storefront",
+    "name": "Storefront",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "storefront"
+  },
+  {
+    "slug": "tag",
+    "name": "Tag",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "tag"
+  },
+  {
+    "slug": "tags",
+    "name": "Tags",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "tags"
+  },
+  {
+    "slug": "ticket",
+    "name": "Ticket",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "ticket"
+  },
+  {
+    "slug": "truck",
+    "name": "Truck",
+    "category": "Shopping & commerce",
+    "categorySlug": "shopping-and-commerce",
+    "id": "truck"
+  },
+  {
+    "slug": "bow-arrow",
+    "name": "Bow Arrow",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "bow-arrow"
+  },
+  {
+    "slug": "club",
+    "name": "Club",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "club"
+  },
+  {
+    "slug": "dice-1",
+    "name": "Dice 1",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-1"
+  },
+  {
+    "slug": "dice-2",
+    "name": "Dice 2",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-2"
+  },
+  {
+    "slug": "dice-3",
+    "name": "Dice 3",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-3"
+  },
+  {
+    "slug": "dice-4",
+    "name": "Dice 4",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-4"
+  },
+  {
+    "slug": "dice-5",
+    "name": "Dice 5",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-5"
+  },
+  {
+    "slug": "dice-6",
+    "name": "Dice 6",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dice-6"
+  },
+  {
+    "slug": "dices",
+    "name": "Dices",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dices"
+  },
+  {
+    "slug": "dumbbell",
+    "name": "Dumbbell",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "dumbbell"
+  },
+  {
+    "slug": "gamepad",
+    "name": "Gamepad",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "gamepad"
+  },
+  {
+    "slug": "gamepad-2",
+    "name": "Gamepad 2",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "gamepad-2"
+  },
+  {
+    "slug": "joystick",
+    "name": "Joystick",
+    "category": "Sports & games",
+    "categorySlug": "sports-and-games",
+    "id": "joystick"
+  },
+  {
+    "slug": "alert-circle",
+    "name": "Alert Circle",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "alert-circle"
+  },
+  {
+    "slug": "alert-triangle",
+    "name": "Alert Triangle",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "alert-triangle"
+  },
+  {
+    "slug": "angry",
+    "name": "Angry",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "angry"
+  },
+  {
+    "slug": "annoyed",
+    "name": "Annoyed",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "annoyed"
+  },
+  {
+    "slug": "award",
+    "name": "Award",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "award"
+  },
+  {
+    "slug": "badge",
+    "name": "Badge",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge"
+  },
+  {
+    "slug": "badge-check",
+    "name": "Badge Check",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-check"
+  },
+  {
+    "slug": "badge-dollar-sign",
+    "name": "Badge Dollar Sign",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-dollar-sign"
+  },
+  {
+    "slug": "badge-info",
+    "name": "Badge Info",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-info"
+  },
+  {
+    "slug": "badge-minus",
+    "name": "Badge Minus",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-minus"
+  },
+  {
+    "slug": "badge-percent",
+    "name": "Badge Percent",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-percent"
+  },
+  {
+    "slug": "badge-plus",
+    "name": "Badge Plus",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-plus"
+  },
+  {
+    "slug": "badge-x",
+    "name": "Badge X",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "badge-x"
+  },
+  {
+    "slug": "biohazard",
+    "name": "Biohazard",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "biohazard"
+  },
+  {
+    "slug": "bookmark",
+    "name": "Bookmark",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "bookmark"
+  },
+  {
+    "slug": "check-circle",
+    "name": "Check Circle",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "check-circle"
+  },
+  {
+    "slug": "check-square",
+    "name": "Check Square",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "check-square"
+  },
+  {
+    "slug": "circle-dashed",
+    "name": "Circle Dashed",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-dashed"
+  },
+  {
+    "slug": "circle-dot",
+    "name": "Circle Dot",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-dot"
+  },
+  {
+    "slug": "circle-dot-dashed",
+    "name": "Circle Dot Dashed",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-dot-dashed"
+  },
+  {
+    "slug": "circle-ellipsis",
+    "name": "Circle Ellipsis",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-ellipsis"
+  },
+  {
+    "slug": "circle-equal",
+    "name": "Circle Equal",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-equal"
+  },
+  {
+    "slug": "circle-off",
+    "name": "Circle Off",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-off"
+  },
+  {
+    "slug": "circle-slash",
+    "name": "Circle Slash",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "circle-slash"
+  },
+  {
+    "slug": "crown",
+    "name": "Crown",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "crown"
+  },
+  {
+    "slug": "error",
+    "name": "Error",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "error"
+  },
+  {
+    "slug": "frown",
+    "name": "Frown",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "frown"
+  },
+  {
+    "slug": "heart-broken",
+    "name": "Heart Broken",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "heart-broken"
+  },
+  {
+    "slug": "heart-crack",
+    "name": "Heart Crack",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "heart-crack"
+  },
+  {
+    "slug": "heart-handshake",
+    "name": "Heart Handshake",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "heart-handshake"
+  },
+  {
+    "slug": "heart-off",
+    "name": "Heart Off",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "heart-off"
+  },
+  {
+    "slug": "help",
+    "name": "Help",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "help"
+  },
+  {
+    "slug": "info",
+    "name": "Info",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "info"
+  },
+  {
+    "slug": "laugh",
+    "name": "Laugh",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "laugh"
+  },
+  {
+    "slug": "loader-pinwheel",
+    "name": "Loader Pinwheel",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "loader-pinwheel"
+  },
+  {
+    "slug": "loading",
+    "name": "Loading",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "loading"
+  },
+  {
+    "slug": "medal",
+    "name": "Medal",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "medal"
+  },
+  {
+    "slug": "meh",
+    "name": "Meh",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "meh"
+  },
+  {
+    "slug": "offline",
+    "name": "Offline",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "offline"
+  },
+  {
+    "slug": "online",
+    "name": "Online",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "online"
+  },
+  {
+    "slug": "pending",
+    "name": "Pending",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "pending"
+  },
+  {
+    "slug": "progress",
+    "name": "Progress",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "progress"
+  },
+  {
+    "slug": "question",
+    "name": "Question",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "question"
+  },
+  {
+    "slug": "spinner",
+    "name": "Spinner",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "spinner"
+  },
+  {
+    "slug": "star",
+    "name": "Star",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "star"
+  },
+  {
+    "slug": "star-half",
+    "name": "Star Half",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "star-half"
+  },
+  {
+    "slug": "success",
+    "name": "Success",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "success"
+  },
+  {
+    "slug": "thumbs-down",
+    "name": "Thumbs Down",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "thumbs-down"
+  },
+  {
+    "slug": "thumbs-up",
+    "name": "Thumbs Up",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "thumbs-up"
+  },
+  {
+    "slug": "warning",
+    "name": "Warning",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "warning"
+  },
+  {
+    "slug": "x-circle",
+    "name": "X Circle",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "x-circle"
+  },
+  {
+    "slug": "x-square",
+    "name": "X Square",
+    "category": "Status & feedback",
+    "categorySlug": "status-and-feedback",
+    "id": "x-square"
+  },
+  {
+    "slug": "anchor",
+    "name": "Anchor",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "anchor--system-and-utility"
+  },
+  {
+    "slug": "battery",
+    "name": "Battery",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "battery"
+  },
+  {
+    "slug": "battery-charging",
+    "name": "Battery Charging",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "battery-charging"
+  },
+  {
+    "slug": "battery-full",
+    "name": "Battery Full",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "battery-full"
+  },
+  {
+    "slug": "battery-low",
+    "name": "Battery Low",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "battery-low"
+  },
+  {
+    "slug": "cog",
+    "name": "Cog",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "cog"
+  },
+  {
+    "slug": "exit-fullscreen",
+    "name": "Exit Fullscreen",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "exit-fullscreen"
+  },
+  {
+    "slug": "flashlight",
+    "name": "Flashlight",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "flashlight"
+  },
+  {
+    "slug": "flashlight-off",
+    "name": "Flashlight Off",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "flashlight-off"
+  },
+  {
+    "slug": "fullscreen",
+    "name": "Fullscreen",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "fullscreen"
+  },
+  {
+    "slug": "hammer",
+    "name": "Hammer",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "hammer"
+  },
+  {
+    "slug": "hand-metal",
+    "name": "Hand Metal",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "hand-metal"
+  },
+  {
+    "slug": "lightbulb",
+    "name": "Lightbulb",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "lightbulb"
+  },
+  {
+    "slug": "link",
+    "name": "Link",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "link"
+  },
+  {
+    "slug": "magnet",
+    "name": "Magnet",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "magnet--system-and-utility"
+  },
+  {
+    "slug": "maximize",
+    "name": "Maximize",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "maximize"
+  },
+  {
+    "slug": "minimize",
+    "name": "Minimize",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "minimize"
+  },
+  {
+    "slug": "power",
+    "name": "Power",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "power"
+  },
+  {
+    "slug": "puzzle",
+    "name": "Puzzle",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "puzzle"
+  },
+  {
+    "slug": "settings",
+    "name": "Settings",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "settings"
+  },
+  {
+    "slug": "sliders",
+    "name": "Sliders",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "sliders"
+  },
+  {
+    "slug": "toggle-off",
+    "name": "Toggle Off",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "toggle-off"
+  },
+  {
+    "slug": "toggle-on",
+    "name": "Toggle On",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "toggle-on"
+  },
+  {
+    "slug": "tools",
+    "name": "Tools",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "tools"
+  },
+  {
+    "slug": "unlink",
+    "name": "Unlink",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "unlink"
+  },
+  {
+    "slug": "wrench",
+    "name": "Wrench",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "wrench"
+  },
+  {
+    "slug": "zoom-in",
+    "name": "Zoom In",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "zoom-in"
+  },
+  {
+    "slug": "zoom-out",
+    "name": "Zoom Out",
+    "category": "System & utility",
+    "categorySlug": "system-and-utility",
+    "id": "zoom-out"
+  },
+  {
+    "slug": "a-arrow-down",
+    "name": "A Arrow Down",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "a-arrow-down"
+  },
+  {
+    "slug": "a-arrow-up",
+    "name": "A Arrow Up",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "a-arrow-up"
+  },
+  {
+    "slug": "a-large-small",
+    "name": "A Large Small",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "a-large-small"
+  },
+  {
+    "slug": "align-center",
+    "name": "Align Center",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "align-center"
+  },
+  {
+    "slug": "align-justify",
+    "name": "Align Justify",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "align-justify"
+  },
+  {
+    "slug": "align-left",
+    "name": "Align Left",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "align-left"
+  },
+  {
+    "slug": "align-right",
+    "name": "Align Right",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "align-right"
+  },
+  {
+    "slug": "ampersand",
+    "name": "Ampersand",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "ampersand"
+  },
+  {
+    "slug": "ampersands",
+    "name": "Ampersands",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "ampersands"
+  },
+  {
+    "slug": "baseline",
+    "name": "Baseline",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "baseline"
+  },
+  {
+    "slug": "bold",
+    "name": "Bold",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "bold"
+  },
+  {
+    "slug": "bullet-list",
+    "name": "Bullet List",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "bullet-list"
+  },
+  {
+    "slug": "case-lower",
+    "name": "Case Lower",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "case-lower"
+  },
+  {
+    "slug": "case-sensitive",
+    "name": "Case Sensitive",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "case-sensitive"
+  },
+  {
+    "slug": "case-upper",
+    "name": "Case Upper",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "case-upper"
+  },
+  {
+    "slug": "checklist",
+    "name": "Checklist",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "checklist"
+  },
+  {
+    "slug": "divide",
+    "name": "Divide",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "divide"
+  },
+  {
+    "slug": "equal",
+    "name": "Equal",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "equal"
+  },
+  {
+    "slug": "equal-not",
+    "name": "Equal Not",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "equal-not"
+  },
+  {
+    "slug": "font",
+    "name": "Font",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "font"
+  },
+  {
+    "slug": "font-size",
+    "name": "Font Size",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "font-size"
+  },
+  {
+    "slug": "heading",
+    "name": "Heading",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "heading"
+  },
+  {
+    "slug": "heading-1",
+    "name": "Heading 1",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "heading-1"
+  },
+  {
+    "slug": "heading-2",
+    "name": "Heading 2",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "heading-2"
+  },
+  {
+    "slug": "heading-3",
+    "name": "Heading 3",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "heading-3"
+  },
+  {
+    "slug": "highlight",
+    "name": "Highlight",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "highlight"
+  },
+  {
+    "slug": "highlighter",
+    "name": "Highlighter",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "highlighter"
+  },
+  {
+    "slug": "indent",
+    "name": "Indent",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "indent"
+  },
+  {
+    "slug": "infinity",
+    "name": "Infinity",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "infinity"
+  },
+  {
+    "slug": "italic",
+    "name": "Italic",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "italic"
+  },
+  {
+    "slug": "languages",
+    "name": "Languages",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "languages"
+  },
+  {
+    "slug": "ligature",
+    "name": "Ligature",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "ligature"
+  },
+  {
+    "slug": "list-check",
+    "name": "List Check",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-check"
+  },
+  {
+    "slug": "list-collapse",
+    "name": "List Collapse",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-collapse"
+  },
+  {
+    "slug": "list-end",
+    "name": "List End",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-end"
+  },
+  {
+    "slug": "list-filter",
+    "name": "List Filter",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-filter"
+  },
+  {
+    "slug": "list-minus",
+    "name": "List Minus",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-minus"
+  },
+  {
+    "slug": "list-plus",
+    "name": "List Plus",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-plus"
+  },
+  {
+    "slug": "list-restart",
+    "name": "List Restart",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-restart"
+  },
+  {
+    "slug": "list-start",
+    "name": "List Start",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-start"
+  },
+  {
+    "slug": "list-todo",
+    "name": "List Todo",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-todo"
+  },
+  {
+    "slug": "list-tree",
+    "name": "List Tree",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-tree"
+  },
+  {
+    "slug": "list-x",
+    "name": "List X",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "list-x"
+  },
+  {
+    "slug": "numbered-list",
+    "name": "Numbered List",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "numbered-list"
+  },
+  {
+    "slug": "outdent",
+    "name": "Outdent",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "outdent"
+  },
+  {
+    "slug": "quote",
+    "name": "Quote",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "quote"
+  },
+  {
+    "slug": "strikethrough",
+    "name": "Strikethrough",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "strikethrough"
+  },
+  {
+    "slug": "subscript",
+    "name": "Subscript",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "subscript"
+  },
+  {
+    "slug": "superscript",
+    "name": "Superscript",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "superscript"
+  },
+  {
+    "slug": "text-color",
+    "name": "Text Color",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "text-color"
+  },
+  {
+    "slug": "text-wrap",
+    "name": "Text Wrap",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "text-wrap"
+  },
+  {
+    "slug": "underline",
+    "name": "Underline",
+    "category": "Text & formatting",
+    "categorySlug": "text-and-formatting",
+    "id": "underline"
+  },
+  {
+    "slug": "alarm",
+    "name": "Alarm",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "alarm"
+  },
+  {
+    "slug": "alarm-clock-check",
+    "name": "Alarm Clock Check",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "alarm-clock-check"
+  },
+  {
+    "slug": "alarm-clock-minus",
+    "name": "Alarm Clock Minus",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "alarm-clock-minus"
+  },
+  {
+    "slug": "alarm-off",
+    "name": "Alarm Off",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "alarm-off"
+  },
+  {
+    "slug": "alarm-plus",
+    "name": "Alarm Plus",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "alarm-plus"
+  },
+  {
+    "slug": "calendar",
+    "name": "Calendar",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar"
+  },
+  {
+    "slug": "calendar-check",
+    "name": "Calendar Check",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-check"
+  },
+  {
+    "slug": "calendar-clock",
+    "name": "Calendar Clock",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-clock"
+  },
+  {
+    "slug": "calendar-days",
+    "name": "Calendar Days",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-days"
+  },
+  {
+    "slug": "calendar-minus",
+    "name": "Calendar Minus",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-minus"
+  },
+  {
+    "slug": "calendar-plus",
+    "name": "Calendar Plus",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-plus"
+  },
+  {
+    "slug": "calendar-range",
+    "name": "Calendar Range",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-range"
+  },
+  {
+    "slug": "calendar-search",
+    "name": "Calendar Search",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-search"
+  },
+  {
+    "slug": "calendar-x",
+    "name": "Calendar X",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "calendar-x"
+  },
+  {
+    "slug": "clock-1",
+    "name": "Clock 1",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "clock-1"
+  },
+  {
+    "slug": "clock-2",
+    "name": "Clock 2",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "clock-2"
+  },
+  {
+    "slug": "clock-3",
+    "name": "Clock 3",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "clock-3"
+  },
+  {
+    "slug": "date",
+    "name": "Date",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "date"
+  },
+  {
+    "slug": "history",
+    "name": "History",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "history"
+  },
+  {
+    "slug": "hourglass",
+    "name": "Hourglass",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "hourglass"
+  },
+  {
+    "slug": "reminder",
+    "name": "Reminder",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "reminder"
+  },
+  {
+    "slug": "schedule",
+    "name": "Schedule",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "schedule"
+  },
+  {
+    "slug": "stopwatch",
+    "name": "Stopwatch",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "stopwatch"
+  },
+  {
+    "slug": "timeline",
+    "name": "Timeline",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "timeline"
+  },
+  {
+    "slug": "timer",
+    "name": "Timer",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "timer"
+  },
+  {
+    "slug": "timer-off",
+    "name": "Timer Off",
+    "category": "Time & calendar",
+    "categorySlug": "time-and-calendar",
+    "id": "timer-off"
+  },
+  {
+    "slug": "anvil",
+    "name": "Anvil",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "anvil"
+  },
+  {
+    "slug": "axe",
+    "name": "Axe",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "axe"
+  },
+  {
+    "slug": "bolt",
+    "name": "Bolt",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "bolt"
+  },
+  {
+    "slug": "brush-cleaning",
+    "name": "Brush Cleaning",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "brush-cleaning"
+  },
+  {
+    "slug": "construction",
+    "name": "Construction",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "construction"
+  },
+  {
+    "slug": "drill",
+    "name": "Drill",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "drill"
+  },
+  {
+    "slug": "hard-hat",
+    "name": "Hard Hat",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "hard-hat"
+  },
+  {
+    "slug": "magnet",
+    "name": "Magnet",
+    "category": "Tools & construction",
+    "categorySlug": "tools-and-construction",
+    "id": "magnet--tools-and-construction"
+  },
+  {
+    "slug": "accessibility",
+    "name": "Accessibility",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "accessibility"
+  },
+  {
+    "slug": "account",
+    "name": "Account",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "account"
+  },
+  {
+    "slug": "avatar",
+    "name": "Avatar",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "avatar"
+  },
+  {
+    "slug": "baby",
+    "name": "Baby",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "baby"
+  },
+  {
+    "slug": "circle-user-round",
+    "name": "Circle User Round",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "circle-user-round"
+  },
+  {
+    "slug": "contact",
+    "name": "Contact",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "contact"
+  },
+  {
+    "slug": "fingerprint",
+    "name": "Fingerprint",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "fingerprint"
+  },
+  {
+    "slug": "glasses",
+    "name": "Glasses",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "glasses"
+  },
+  {
+    "slug": "group",
+    "name": "Group",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "group"
+  },
+  {
+    "slug": "hand",
+    "name": "Hand",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "hand"
+  },
+  {
+    "slug": "hat-glasses",
+    "name": "Hat Glasses",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "hat-glasses"
+  },
+  {
+    "slug": "id-card",
+    "name": "Id Card",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "id-card"
+  },
+  {
+    "slug": "login",
+    "name": "Login",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "login"
+  },
+  {
+    "slug": "logout",
+    "name": "Logout",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "logout"
+  },
+  {
+    "slug": "people",
+    "name": "People",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "people"
+  },
+  {
+    "slug": "person-standing",
+    "name": "Person Standing",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "person-standing"
+  },
+  {
+    "slug": "profile",
+    "name": "Profile",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "profile"
+  },
+  {
+    "slug": "user",
+    "name": "User",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user"
+  },
+  {
+    "slug": "user-check",
+    "name": "User Check",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-check"
+  },
+  {
+    "slug": "user-circle",
+    "name": "User Circle",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-circle"
+  },
+  {
+    "slug": "user-edit",
+    "name": "User Edit",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-edit"
+  },
+  {
+    "slug": "user-lock",
+    "name": "User Lock",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-lock"
+  },
+  {
+    "slug": "user-minus",
+    "name": "User Minus",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-minus"
+  },
+  {
+    "slug": "user-plus",
+    "name": "User Plus",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-plus"
+  },
+  {
+    "slug": "user-search",
+    "name": "User Search",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-search"
+  },
+  {
+    "slug": "user-settings",
+    "name": "User Settings",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-settings"
+  },
+  {
+    "slug": "user-square",
+    "name": "User Square",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-square"
+  },
+  {
+    "slug": "user-star",
+    "name": "User Star",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-star"
+  },
+  {
+    "slug": "user-x",
+    "name": "User X",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "user-x"
+  },
+  {
+    "slug": "users",
+    "name": "Users",
+    "category": "Users & accounts",
+    "categorySlug": "users-and-accounts",
+    "id": "users"
+  },
+  {
+    "slug": "bird",
+    "name": "Bird",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "bird"
+  },
+  {
+    "slug": "bubbles",
+    "name": "Bubbles",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "bubbles"
+  },
+  {
+    "slug": "cannabis",
+    "name": "Cannabis",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cannabis"
+  },
+  {
+    "slug": "cat",
+    "name": "Cat",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cat"
+  },
+  {
+    "slug": "cloud",
+    "name": "Cloud",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud"
+  },
+  {
+    "slug": "cloud-drizzle",
+    "name": "Cloud Drizzle",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-drizzle"
+  },
+  {
+    "slug": "cloud-fog",
+    "name": "Cloud Fog",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-fog"
+  },
+  {
+    "slug": "cloud-hail",
+    "name": "Cloud Hail",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-hail"
+  },
+  {
+    "slug": "cloud-lightning",
+    "name": "Cloud Lightning",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-lightning"
+  },
+  {
+    "slug": "cloud-moon",
+    "name": "Cloud Moon",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-moon"
+  },
+  {
+    "slug": "cloud-moon-rain",
+    "name": "Cloud Moon Rain",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-moon-rain"
+  },
+  {
+    "slug": "cloud-off",
+    "name": "Cloud Off",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-off"
+  },
+  {
+    "slug": "cloud-rain",
+    "name": "Cloud Rain",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-rain"
+  },
+  {
+    "slug": "cloud-rain-wind",
+    "name": "Cloud Rain Wind",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-rain-wind"
+  },
+  {
+    "slug": "cloud-snow",
+    "name": "Cloud Snow",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-snow"
+  },
+  {
+    "slug": "cloud-sun",
+    "name": "Cloud Sun",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-sun"
+  },
+  {
+    "slug": "cloud-sun-rain",
+    "name": "Cloud Sun Rain",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloud-sun-rain"
+  },
+  {
+    "slug": "cloudy",
+    "name": "Cloudy",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "cloudy"
+  },
+  {
+    "slug": "clover",
+    "name": "Clover",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "clover"
+  },
+  {
+    "slug": "dog",
+    "name": "Dog",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "dog"
+  },
+  {
+    "slug": "droplet",
+    "name": "Droplet",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "droplet"
+  },
+  {
+    "slug": "droplets",
+    "name": "Droplets",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "droplets"
+  },
+  {
+    "slug": "eclipse",
+    "name": "Eclipse",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "eclipse"
+  },
+  {
+    "slug": "feather",
+    "name": "Feather",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "feather"
+  },
+  {
+    "slug": "fish",
+    "name": "Fish",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "fish"
+  },
+  {
+    "slug": "fish-off",
+    "name": "Fish Off",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "fish-off"
+  },
+  {
+    "slug": "fish-symbol",
+    "name": "Fish Symbol",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "fish-symbol"
+  },
+  {
+    "slug": "flame",
+    "name": "Flame",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "flame"
+  },
+  {
+    "slug": "flower",
+    "name": "Flower",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "flower"
+  },
+  {
+    "slug": "flower-2",
+    "name": "Flower 2",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "flower-2"
+  },
+  {
+    "slug": "ghost",
+    "name": "Ghost",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "ghost"
+  },
+  {
+    "slug": "haze",
+    "name": "Haze",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "haze"
+  },
+  {
+    "slug": "lightning",
+    "name": "Lightning",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "lightning"
+  },
+  {
+    "slug": "moon",
+    "name": "Moon",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "moon"
+  },
+  {
+    "slug": "moon-star",
+    "name": "Moon Star",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "moon-star"
+  },
+  {
+    "slug": "mountain",
+    "name": "Mountain",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "mountain"
+  },
+  {
+    "slug": "mountain-snow",
+    "name": "Mountain Snow",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "mountain-snow"
+  },
+  {
+    "slug": "rainbow",
+    "name": "Rainbow",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "rainbow"
+  },
+  {
+    "slug": "raindrop",
+    "name": "Raindrop",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "raindrop"
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "snowflake"
+  },
+  {
+    "slug": "sunrise",
+    "name": "Sunrise",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "sunrise"
+  },
+  {
+    "slug": "sunset",
+    "name": "Sunset",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "sunset"
+  },
+  {
+    "slug": "thermometer",
+    "name": "Thermometer",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "thermometer"
+  },
+  {
+    "slug": "tornado",
+    "name": "Tornado",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "tornado"
+  },
+  {
+    "slug": "tree",
+    "name": "Tree",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "tree"
+  },
+  {
+    "slug": "waves",
+    "name": "Waves",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "waves"
+  },
+  {
+    "slug": "wind",
+    "name": "Wind",
+    "category": "Weather & nature",
+    "categorySlug": "weather-and-nature",
+    "id": "wind"
+  }
+]
