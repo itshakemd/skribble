@@ -1,0 +1,29 @@
+.library { max-width: 1280px; margin: 0 auto; padding: 31px 54px 42px; scroll-margin-top: 0; }
+.library-heading { display: flex; align-items: flex-start; justify-content: space-between; }
+.library h2 { margin: 0; font: 800 42px/1.12 var(--font-gloria), cursive; letter-spacing: -1.5px; }
+.library-count, .results-count { color: #737373; font: 10px/1.5 var(--font-gloria), cursive; }
+.library-count { margin: 4px 0 0; }
+.search-box { width: 358px; height: 46px; padding: 0 14px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
+.search-box:focus-within { outline: 2px solid #bcbcbc; outline-offset: 1px; }
+.search-symbol { flex: none; width: 15px; height: 15px; border: 1.5px solid #606060; border-radius: 50%; position: relative; transform: scale(.8); }
+.search-symbol::after { content: ""; position: absolute; width: 7px; height: 1.5px; right: -5px; bottom: -2px; background: #606060; transform: rotate(48deg); border-radius: 2px; }
+.search-box input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 12px; }
+.search-box input::placeholder { color: #666; opacity: 1; }
+.category-list { margin-top: 20px; display: flex; align-items: center; gap: 8px; }
+.category-chip { min-height: 32px; padding: 0 14px; border: 1px solid var(--line); border-radius: 18px; background: transparent; color: #575757; font-size: 11px; font-weight: 700; white-space: nowrap; cursor: pointer; transition: .15s ease; }
+.category-chip:hover { border-color: #858585; }
+.category-chip.is-active { border-color: var(--ink); background: var(--ink); color: #fff; }
+.icon-grid { margin-top: 17px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.icon-card { height: 121px; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: var(--ink); cursor: pointer; transition: border-color .15s ease, background-color .15s ease; }
+.icon-card:hover { border-color: #777; }
+.icon-card.is-selected { border: 2px solid #333; background: #e0e0e0; }
+.icon-artwork { width: 51px; height: 51px; position: relative; display: block; flex: none; }
+.icon-artwork-layer { position: absolute; display: block; }
+.icon-artwork-image, .icon-artwork-custom-image { position: absolute; transform-origin: top left; }
+.icon-artwork-image { width: auto; height: auto; max-width: none; }
+.icon-name { max-width: calc(100% - 8px); overflow: hidden; text-overflow: ellipsis; font: 10px/1.3 var(--font-gloria), cursive; white-space: nowrap; }
+.library-footer { margin-top: 14px; display: flex; justify-content: space-between; align-items: center; }
+.results-count { margin: 0; }
+.load-more { width: 106px; height: 36px; font: 700 11px var(--font-gloria), cursive; }
+.load-more:disabled { color: var(--ink); opacity: 1; cursor: default; }
+
