@@ -1,0 +1,11 @@
+{
+  "name": "@itshakemd/skribble-icons",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./categories/*": {
+      "types": "./dist/categories/*.d.ts",
+      "import": "./dist/categories/*.js"
+    }
+  }
+}
