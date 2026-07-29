@@ -2,10 +2,16 @@
   "name": "@itshakemd/skribble-icons",
   "version": "0.1.0",
   "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "scripts": {
     "build": "node scripts/build.mjs && tsc -p tsconfig.build.json"
   },
   "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
     "./categories/*": {
       "types": "./dist/categories/*.d.ts",
       "import": "./dist/categories/*.js"
