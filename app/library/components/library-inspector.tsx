@@ -46,7 +46,7 @@ export default function LibraryInspector({ icon, iconColor, onIconColorChange, p
           <span className="inspector-size-value">{downloadSize} × {downloadSize} px</span>
           <div className="inspector-size-options">
             {downloadSizes.map((size) => (
-              <button key={size} className={`inspector-size-option${downloadSize === size ? " is-active" : ""}`} type="button" onClick={() => onDownloadSizeChange(size)} aria-pressed={downloadSize === size}>{size}</button>
+              <button key={size} className={`inspector-size-option${downloadSize === size ? " is-active" : ""}`} type="button" onClick={() => onDownloadSizeChange(size)} aria-label={`Set download size to ${size} pixels`} aria-pressed={downloadSize === size}>{size}</button>
             ))}
           </div>
         </fieldset>
@@ -58,5 +58,6 @@ export default function LibraryInspector({ icon, iconColor, onIconColorChange, p
     </aside>
   );
 }
+
 
 
