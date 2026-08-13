@@ -1,13 +1,19 @@
 {
   "name": "@itshakemd/skribble-icons",
   "version": "0.1.0",
+  "description": "Hand-drawn SVG icons as tree-shakeable React components.",
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "sideEffects": false,
-  "scripts": {
-    "build": "node scripts/build.mjs && tsc -p tsconfig.build.json"
-  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -20,6 +26,23 @@
     "./categories/*": {
       "types": "./dist/categories/*.d.ts",
       "import": "./dist/categories/*.js"
-    }
-  }
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && tsc -p tsconfig.build.json",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@svgr/core": "^8.1.0",
+    "@svgr/plugin-jsx": "^8.1.0",
+    "@svgr/plugin-svgo": "^8.1.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "license": "CC-BY-4.0"
 }
+
