@@ -22,7 +22,7 @@ export default function LibraryScreen() {
             <img src="/api/icons/development-and-programming/git-hub" alt="" />
             <span>GitHub</span>
           </a>
-          <button className="button button-outline nav-npm" type="button" disabled title="NPM link coming soon">NPM</button>
+          <a className="button button-outline nav-npm" href="https://www.npmjs.com/package/skribble" target="_blank" rel="noreferrer" aria-label="Skribble on npm">NPM</a>
         </nav>
       </header>
       <div className="library-workspace">
@@ -63,4 +63,5 @@ export default function LibraryScreen() {
     </main>
   );
 }
+
 
