@@ -2,9 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
 
+const coverImage = {
+  url: "/assets/Library%20cover.png",
+  width: 1280,
+  height: 720,
+  alt: "Skribble — Hand-drawn icons with a human touch.",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://skribble.itshakemd.com"),
   title: "Skribble — Small icons. Big character.",
   description: "A hand-drawn icon library for interfaces, presentations, and side projects.",
+  openGraph: {
+    images: [coverImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [coverImage],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
